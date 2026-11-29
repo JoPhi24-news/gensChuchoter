@@ -526,7 +526,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Vivek Ramaswamy',fr,USA,#18e8e8,#18e8e8,2,0.352384338715
 'Sophia Chikirou',fr,Frankreich,#e8e808,#e8e808,2,0.352194548567
 'Gérard Larcher',fr,Frankreich,#e8e808,#e8e808,2,0.350619755259
-'Roger Corman',fr,USA,#18e8e8,#18e8e8,2,0.350473882120
 'Pape Leo',fr,USA,#18e8e8,#18e8e8,1,0.350455282161
 'Karim Benzema',fr,Frankreich,#e8e808,#e8e808,3,0.350095320951
 'Kevin McCarthy',fr,USA,#18e8e8,#18e8e8,2,0.350038302294
@@ -805,6 +804,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Demeke Mekonnen',fr,unknown,#111111,#111111,1,0.298170774121
 'David Weiss',fr,Deutschland,#1818e8,#1818e8,1,0.298087831230
 'Kevin Hart',fr,unknown,#111111,#111111,1,0.298033426972
+'Roger Corman',fr,USA,#18e8e8,#18e8e8,1,0.297902814802
 'Carter Reum',fr,unknown,#111111,#111111,1,0.297417373794
 'Tim Müller',fr,Deutschland,#1818e8,#1818e8,1,0.297150284362
 'Sultan al-Jaber',fr,VAE,#ff33bb,#ff33bb,2,0.296990320647
