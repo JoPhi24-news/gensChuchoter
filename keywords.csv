@@ -970,7 +970,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Willy Brandt',fr,Deutschland,#1818e8,#1818e8,1,0.254272689006
 'Markus Söder',fr,Deutschland,#1818e8,#1818e8,1,0.253983484564
 'Paul Ronzheimer',fr,Deutschland,#1818e8,#1818e8,2,0.253622557034
-'Papst Franziskus',fr,Vatikan,#58b8e8,#58b8e8,1,0.253619113589
 'Wolfgang Benz',fr,Deutschland,#1818e8,#1818e8,1,0.252869540753
 'Finnegan Biden',fr,USA,#18e8e8,#18e8e8,1,0.250985012725
 'George Washington',fr,USA,#18e8e8,#18e8e8,2,0.250694804707
@@ -1056,6 +1055,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Alexander von Humboldt',fr,Deutschland,#1818e8,#1818e8,1,0.216768833216
 'Rainer Maria Woelki',fr,Deutschland,#1818e8,#1818e8,1,0.216651872609
 'Derek Chauvin',fr,unknown,#111111,#111111,1,0.216381897404
+'Papst Franziskus',fr,Vatikan,#58b8e8,#58b8e8,1,0.215576246551
 'Herbert Diess',fr,Deutschland,#1818e8,#1818e8,1,0.214900351293
 'John Kerry',fr,USA,#18e8e8,#18e8e8,2,0.214092510366
 'Tamim bin Hamad Al Thani',fr,Katar,#33ffbb,#33ffbb,2,0.212958869968
