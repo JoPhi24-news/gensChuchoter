@@ -1,4 +1,8 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
+'Teddy Riner',fr,unknown,#111111,#111111,2,0.606139201637
+'Kayla Harrison',fr,unknown,#111111,#111111,2,0.501751968300
+'Jean Silva',fr,unknown,#111111,#111111,2,0.501685759251
+'Robert Pattinson',fr,unknown,#111111,#111111,2,0.500914732213
 'Marine Tondelier',fr,unknown,#111111,#111111,3,0.485520793581
 'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.482505351673
 'Karoline Leavitt',fr,unknown,#111111,#111111,3,0.480554952985
@@ -665,7 +669,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kate Hudson',fr,USA,#18e8e8,#18e8e8,1,0.317104820415
 'Tasneem Essop',fr,Südafrika,#ee4411,#ee4411,1,0.316797335311
 'Matt Gaetz',fr,USA,#18e8e8,#18e8e8,1,0.316399234899
-'Kamilla Cardoso',fr,Brasilien,#58e838,#58e838,1,0.316074211806
 'Maya Rudolph',fr,USA,#18e8e8,#18e8e8,1,0.316067632073
 'Andrew Tate',fr,USA,#18e8e8,#18e8e8,2,0.315783238111
 'Lawrence Jones',fr,USA,#18e8e8,#18e8e8,1,0.315379065385
@@ -905,6 +908,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Irina Shayk',fr,Russland,#e81818,#e81818,1,0.270470485804
 'Brian Kilmeade',fr,unknown,#111111,#111111,1,0.269914372303
 'Jan Böhmermann',fr,Deutschland,#1818e8,#1818e8,3,0.269670745153
+'Kamilla Cardoso',fr,Brasilien,#58e838,#58e838,1,0.268663080035
 'Camille Etienne',fr,Frankreich,#e8e808,#e8e808,2,0.268584809940
 'Rudolf Steiner',fr,Oesterreich,#5522dd,#5522dd,1,0.267891876517
 'Subrahmanyam Jaishankar',fr,Indien,#995533,#995533,2,0.267620098876
