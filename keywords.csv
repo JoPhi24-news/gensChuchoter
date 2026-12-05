@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Teddy Riner',fr,unknown,#111111,#111111,3,0.655774294849
+'Teddy Riner',fr,unknown,#111111,#111111,3,0.585091198349
 'Kayla Harrison',fr,unknown,#111111,#111111,2,0.501751968300
 'Jean Silva',fr,unknown,#111111,#111111,2,0.501685759251
 'Robert Pattinson',fr,unknown,#111111,#111111,2,0.500914732213
@@ -8,14 +8,14 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gabriel Attal',fr,Frankreich,#e8e808,#e8e808,3,0.482074877459
 'Karoline Leavitt',fr,unknown,#111111,#111111,3,0.480554952985
 'Donald Trump',fr,USA,#18e8e8,#18e8e8,3,0.478996569744
-'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.478112627759
+'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.478792309455
 'James Bond',fr,unknown,#111111,#111111,3,0.477792006608
-'Raphaël Glucksmann',fr,unknown,#111111,#111111,3,0.476261432216
+'Raphaël Glucksmann',fr,unknown,#111111,#111111,3,0.476944803393
 'Daniel Siad',fr,unknown,#111111,#111111,2,0.475844072400
 'François Hollande',fr,unknown,#111111,#111111,2,0.474534153911
 'Baptiste Marteau',fr,unknown,#111111,#111111,2,0.473264406632
+'Jean-Luc Mélenchon',fr,Frankreich,#e8e808,#e8e808,3,0.471972182679
 'Jon Ossoff',fr,unknown,#111111,#111111,3,0.471803969376
-'Jean-Luc Mélenchon',fr,Frankreich,#e8e808,#e8e808,3,0.471278889345
 'Bruno Retailleau',fr,Frankreich,#e8e808,#e8e808,3,0.469478671652
 'Volodymyr Zelensky',fr,Ukraine,#e818e8,#e818e8,3,0.468795910619
 'Thomas Müller',fr,unknown,#111111,#111111,1,0.467418860063
@@ -394,6 +394,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Martin Shaw',fr,unknown,#111111,#111111,2,0.374852163588
 'Michele Singer',fr,unknown,#111111,#111111,1,0.374847978658
 'Yoav Gallant ',fr,unknown,#111111,#111111,1,0.374766323013
+'Fabien Roussel',fr,unknown,#111111,#111111,3,0.374628276291
 'Amihai Eliyahu',fr,unknown,#111111,#111111,1,0.374616260837
 'William Schabas ',fr,unknown,#111111,#111111,1,0.374616250000
 'Thilo Jung',fr,unknown,#111111,#111111,1,0.374616250000
@@ -412,7 +413,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Jacob Frey',fr,unknown,#111111,#111111,1,0.373443212370
 'Charlie Kirk',fr,USA,#18e8e8,#18e8e8,2,0.373416650491
 'Jimmy Kimmel',fr,USA,#18e8e8,#18e8e8,2,0.372949195040
-'Fabien Roussel',fr,unknown,#111111,#111111,3,0.372863160273
 'Angelina Jolie',fr,unknown,#111111,#111111,2,0.372787282941
 'Chuck Schumer',fr,USA,#18e8e8,#18e8e8,1,0.372598511974
 'Christian Lindner',fr,Deutschland,#1818e8,#1818e8,3,0.372181692859
