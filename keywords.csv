@@ -1,11 +1,11 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Teddy Riner',fr,unknown,#111111,#111111,3,0.653369469876
+'Teddy Riner',fr,unknown,#111111,#111111,3,0.655774294849
 'Kayla Harrison',fr,unknown,#111111,#111111,2,0.501751968300
 'Jean Silva',fr,unknown,#111111,#111111,2,0.501685759251
 'Robert Pattinson',fr,unknown,#111111,#111111,2,0.500914732213
 'Marine Tondelier',fr,unknown,#111111,#111111,3,0.486185697323
-'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.484514102203
-'Gabriel Attal',fr,Frankreich,#e8e808,#e8e808,3,0.481401754581
+'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.485181015187
+'Gabriel Attal',fr,Frankreich,#e8e808,#e8e808,3,0.482074877459
 'Karoline Leavitt',fr,unknown,#111111,#111111,3,0.480554952985
 'Donald Trump',fr,USA,#18e8e8,#18e8e8,3,0.478996569744
 'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.478112627759
@@ -27,23 +27,23 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sven Schulze',fr,unknown,#111111,#111111,2,0.463286277921
 'François Ruffin',fr,unknown,#111111,#111111,2,0.463028386311
 'Eric Dane',fr,unknown,#111111,#111111,2,0.462671392302
+'Emmanuel Macron',fr,Frankreich,#e8e808,#e8e808,3,0.462463825816
 'Jonathan Ross',fr,unknown,#111111,#111111,2,0.462158602298
 'Jérôme Guedj',fr,unknown,#111111,#111111,3,0.462139204787
 'Steve Bannon',fr,unknown,#111111,#111111,1,0.462132810389
 'Viktor Orban',fr,unknown,#111111,#111111,3,0.461091830253
 'Gérald Darmanin',fr,Frankreich,#e8e808,#e8e808,3,0.460910450559
-'Emmanuel Macron',fr,Frankreich,#e8e808,#e8e808,3,0.460322900944
 'Hunter Schafer',fr,unknown,#111111,#111111,2,0.459847313033
 'Elon Musk',fr,USA,#18e8e8,#18e8e8,3,0.459612508318
 'François Mitterrand',fr,unknown,#111111,#111111,3,0.458982992703
 'Maria Corina Machado',fr,Venezuela,#aa3399,#aa3399,2,0.458848631920
 'Christophe Gleizes',fr,unknown,#111111,#111111,3,0.457569167724
+'président de la République',fr,Frankreich,#e8e808,#e8e808,3,0.457198754432
 'Hillary Clinton',fr,USA,#18e8e8,#18e8e8,3,0.456574447903
-'président de la République',fr,Frankreich,#e8e808,#e8e808,3,0.456476074046
 'Michael Showalter',fr,unknown,#111111,#111111,2,0.455955919274
+'Nicolas Sarkozy',fr,Frankreich,#e8e808,#e8e808,3,0.455937667198
 'HBO Max',fr,unknown,#111111,#111111,3,0.455531466187
 'Marco Rubio',fr,USA,#18e8e8,#18e8e8,3,0.455268297673
-'Nicolas Sarkozy',fr,Frankreich,#e8e808,#e8e808,3,0.455212485996
 'Todd Blanche',fr,unknown,#111111,#111111,3,0.455194822417
 'Delcy Rodriguez',fr,unknown,#111111,#111111,3,0.454806983921
 'Léa Salamé',fr,unknown,#111111,#111111,2,0.454775411763
@@ -79,10 +79,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kristi Noem',fr,unknown,#111111,#111111,3,0.443585582380
 'Nicolas Cage',fr,unknown,#111111,#111111,2,0.443563063910
 'Claire Legendre',fr,unknown,#111111,#111111,2,0.443480281736
+'Vladimir Poutine',fr,Russland,#e81818,#e81818,3,0.443278003813
 'Joshua Van',fr,unknown,#111111,#111111,2,0.442828066558
 'Katie Zacharia',fr,unknown,#111111,#111111,3,0.442791361020
 'Boualem Sansal',fr,Algerien,#f43a7f,#f43a7f,3,0.442668993451
-'Vladimir Poutine',fr,Russland,#e81818,#e81818,3,0.442527801509
 'Nicolas Maduro',fr,unknown,#111111,#111111,2,0.442255979431
 'Abdelmadjid Tebboune',fr,unknown,#111111,#111111,2,0.442203175567
 'My Sister',fr,unknown,#111111,#111111,1,0.441827398082
