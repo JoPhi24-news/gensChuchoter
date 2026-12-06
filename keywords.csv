@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Teddy Riner',fr,unknown,#111111,#111111,3,0.585091198349
+'Teddy Riner',fr,unknown,#111111,#111111,3,0.511374217688
 'Kayla Harrison',fr,unknown,#111111,#111111,2,0.501751968300
 'Jean Silva',fr,unknown,#111111,#111111,2,0.501685759251
 'Robert Pattinson',fr,unknown,#111111,#111111,2,0.500914732213
@@ -7,8 +7,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.485181015187
 'Gabriel Attal',fr,Frankreich,#e8e808,#e8e808,3,0.482074877459
 'Karoline Leavitt',fr,unknown,#111111,#111111,3,0.480554952985
+'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.479470636156
 'Donald Trump',fr,USA,#18e8e8,#18e8e8,3,0.478996569744
-'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.478792309455
 'James Bond',fr,unknown,#111111,#111111,3,0.477792006608
 'Raphaël Glucksmann',fr,unknown,#111111,#111111,3,0.476944803393
 'Daniel Siad',fr,unknown,#111111,#111111,2,0.475844072400
@@ -118,10 +118,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Yves Bournazel',fr,Frankreich,#e8e808,#e8e808,2,0.435283640656
 'James Talarico',fr,unknown,#111111,#111111,1,0.435158062193
 'Léon XIV',fr,Vatikan,#dd5544,#dd5544,3,0.435135964615
+'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.435111709901
 'Bezalel Smotrich',fr,Israel,#3311cc,#3311cc,3,0.434742332369
 'Jacob Elordi',fr,unknown,#111111,#111111,1,0.434619125510
 'Gerald Darmanin',fr,Frankreich,#e8e808,#e8e808,2,0.434467599199
-'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.434345460499
 'Thomas Massie',fr,unknown,#111111,#111111,2,0.434336936412
 'Ciryl Gane',fr,unknown,#111111,#111111,1,0.434287814179
 'Kendall Jenner',fr,unknown,#111111,#111111,1,0.433860536929
