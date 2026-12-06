@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Teddy Riner',fr,unknown,#111111,#111111,3,0.511374217688
 'Kayla Harrison',fr,unknown,#111111,#111111,2,0.501751968300
 'Jean Silva',fr,unknown,#111111,#111111,2,0.501685759251
 'Robert Pattinson',fr,unknown,#111111,#111111,2,0.500914732213
@@ -51,6 +50,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Tim Walz',fr,unknown,#111111,#111111,2,0.454310716387
 'Premier ministre',fr,Frankreich,#e8e808,#e8e808,3,0.454119938433
 'Stephen Colbert',fr,USA,#18e8e8,#18e8e8,2,0.453818250076
+'Teddy Riner',fr,unknown,#111111,#111111,3,0.453260253671
 'Amélie de Montchalin',fr,unknown,#111111,#111111,1,0.453253280310
 'Barack Obama',fr,USA,#18e8e8,#18e8e8,3,0.453179359504
 'David Letterman',fr,unknown,#111111,#111111,2,0.453115494815
