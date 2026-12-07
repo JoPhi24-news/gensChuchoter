@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Kayla Harrison',fr,unknown,#111111,#111111,2,0.501751968300
 'Jean Silva',fr,unknown,#111111,#111111,2,0.501685759251
 'Robert Pattinson',fr,unknown,#111111,#111111,2,0.500914732213
 'Marine Tondelier',fr,unknown,#111111,#111111,3,0.486185697323
@@ -239,6 +238,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Philippe Brun',fr,unknown,#111111,#111111,3,0.426646193815
 'Howie Mandel',fr,unknown,#111111,#111111,1,0.426632355671
 'Jorge Masvidal',fr,unknown,#111111,#111111,1,0.426549105530
+'Kayla Harrison',fr,unknown,#111111,#111111,1,0.426489188055
 'Diego Lopes',fr,unknown,#111111,#111111,1,0.426403344994
 'László Krasznahorkai',fr,Ungarn,#99aa33,#99aa33,1,0.426324337111
 'Ali Abdelaziz',fr,unknown,#111111,#111111,1,0.426271711471
