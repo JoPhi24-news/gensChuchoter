@@ -1,5 +1,10 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Jean Silva',fr,unknown,#111111,#111111,2,0.501685759251
+'David Lisnard',fr,unknown,#111111,#111111,2,0.605189984558
+'Dominique de Villepin',fr,unknown,#111111,#111111,2,0.601894173460
+'Yaroslav Amosov',fr,unknown,#111111,#111111,2,0.509766951353
+'Navajo Stirling',fr,unknown,#111111,#111111,2,0.506497072294
+'Amanda Nunes',fr,unknown,#111111,#111111,2,0.506178297406
+'Kevin Vallejos',fr,unknown,#111111,#111111,2,0.502496314589
 'Robert Pattinson',fr,unknown,#111111,#111111,2,0.500914732213
 'Marine Tondelier',fr,unknown,#111111,#111111,3,0.486185697323
 'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.485181015187
@@ -239,6 +244,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Howie Mandel',fr,unknown,#111111,#111111,1,0.426632355671
 'Jorge Masvidal',fr,unknown,#111111,#111111,1,0.426549105530
 'Kayla Harrison',fr,unknown,#111111,#111111,1,0.426489188055
+'Jean Silva',fr,unknown,#111111,#111111,1,0.426432985363
 'Diego Lopes',fr,unknown,#111111,#111111,1,0.426403344994
 'László Krasznahorkai',fr,Ungarn,#99aa33,#99aa33,1,0.426324337111
 'Ali Abdelaziz',fr,unknown,#111111,#111111,1,0.426271711471
