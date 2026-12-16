@@ -1,7 +1,7 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Jacques Chirac',fr,unknown,#111111,#111111,2,0.609368517134
-'David Lisnard',fr,unknown,#111111,#111111,3,0.532917508516
-'Dominique de Villepin',fr,unknown,#111111,#111111,3,0.528019590972
+'Jacques Chirac',fr,unknown,#111111,#111111,3,0.597464694564
+'David Lisnard',fr,unknown,#111111,#111111,3,0.534625115066
+'Dominique de Villepin',fr,unknown,#111111,#111111,3,0.530908447354
 'Yaroslav Amosov',fr,unknown,#111111,#111111,2,0.509766951353
 'Israel Adesanya',fr,unknown,#111111,#111111,2,0.509080934496
 'Navajo Stirling',fr,unknown,#111111,#111111,2,0.506497072294
@@ -12,7 +12,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Robert Pattinson',fr,unknown,#111111,#111111,2,0.500914732213
 'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.497282492510
 'Gabriel Attal',fr,Frankreich,#e8e808,#e8e808,3,0.493963925923
-'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.493080873672
+'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.493730680728
 'Marine Tondelier',fr,unknown,#111111,#111111,3,0.486849273836
 'Jean-Luc Mélenchon',fr,Frankreich,#e8e808,#e8e808,3,0.486216447710
 'Raphaël Glucksmann',fr,unknown,#111111,#111111,3,0.485039755446
@@ -44,28 +44,28 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Elon Musk',fr,USA,#18e8e8,#18e8e8,3,0.459612508318
 'François Mitterrand',fr,unknown,#111111,#111111,3,0.458982992703
 'Maria Corina Machado',fr,Venezuela,#aa3399,#aa3399,2,0.458848631920
+'Nicolas Sarkozy',fr,Frankreich,#e8e808,#e8e808,3,0.458824065272
 'président de la République',fr,Frankreich,#e8e808,#e8e808,3,0.457920003923
 'Premier ministre',fr,Frankreich,#e8e808,#e8e808,3,0.457742287719
 'Christophe Gleizes',fr,unknown,#111111,#111111,3,0.457569167724
-'Nicolas Sarkozy',fr,Frankreich,#e8e808,#e8e808,3,0.457383726793
 'Hillary Clinton',fr,USA,#18e8e8,#18e8e8,3,0.456574447903
 'Michael Showalter',fr,unknown,#111111,#111111,2,0.455955919274
 'HBO Max',fr,unknown,#111111,#111111,3,0.455531466187
 'Marco Rubio',fr,USA,#18e8e8,#18e8e8,3,0.455268297673
 'Todd Blanche',fr,unknown,#111111,#111111,3,0.455194822417
+'Edouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.454939424375
 'Quentin Deranque',fr,unknown,#111111,#111111,3,0.454856248312
 'Delcy Rodriguez',fr,unknown,#111111,#111111,3,0.454806983921
 'Léa Salamé',fr,unknown,#111111,#111111,2,0.454775411763
 'Teddy Riner',fr,unknown,#111111,#111111,3,0.454716896600
 'Dolly Parton',fr,unknown,#111111,#111111,3,0.454528681028
 'Tim Walz',fr,unknown,#111111,#111111,2,0.454310716387
-'Edouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.454212264581
 'Stephen Colbert',fr,USA,#18e8e8,#18e8e8,2,0.453818250076
 'Amélie de Montchalin',fr,unknown,#111111,#111111,1,0.453253280310
 'Barack Obama',fr,USA,#18e8e8,#18e8e8,3,0.453179359504
 'David Letterman',fr,unknown,#111111,#111111,2,0.453115494815
+'Sébastien Lecornu',fr,Frankreich,#e8e808,#e8e808,3,0.452935308565
 'Larry David',fr,unknown,#111111,#111111,2,0.452357208233
-'Sébastien Lecornu',fr,Frankreich,#e8e808,#e8e808,3,0.452204179181
 'Tom Cruise',fr,unknown,#111111,#111111,2,0.451898890422
 'François Bayrou',fr,Frankreich,#e8e808,#e8e808,3,0.451643942985
 'Keir Starmer',fr,unknown,#111111,#111111,3,0.451451339291
@@ -319,10 +319,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Noël Barrot',fr,unknown,#111111,#111111,2,0.409204640503
 'Jane Fonda',fr,unknown,#111111,#111111,2,0.408942326090
 'Stormy Daniels',fr,USA,#18e8e8,#18e8e8,1,0.408604237086
+'Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.408472461991
 'Raphaël Arnault',fr,unknown,#111111,#111111,2,0.408411000244
 'Cilia Flores',fr,unknown,#111111,#111111,2,0.408243178162
 'Kamel Daoud',fr,unknown,#111111,#111111,1,0.408156809337
-'Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.407654515335
 'Dick Cheney',fr,USA,#18e8e8,#18e8e8,1,0.407523521655
 'Lecornu II',fr,Frankreich,#e8e808,#e8e808,1,0.407223979946
 'Chappell Roan',fr,unknown,#111111,#111111,2,0.407077019228
@@ -521,11 +521,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ehud Olmert',fr,Israel,#3311cc,#3311cc,1,0.359169824603
 'Jack Lang',fr,unknown,#111111,#111111,1,0.359067229666
 'Lana Del Rey',fr,USA,#18e8e8,#18e8e8,1,0.359048466216
+'Gérard Larcher',fr,Frankreich,#e8e808,#e8e808,2,0.358873840743
 'Jeanne du Barry',fr,Frankreich,#e8e808,#e8e808,2,0.358805348251
 'Emma Stone',fr,USA,#18e8e8,#18e8e8,1,0.358709971492
 'David Cameron',fr,UK,#e838e8,#e838e8,2,0.358247662093
 'Sabrina Carpenter',fr,USA,#18e8e8,#18e8e8,1,0.357987037357
-'Gérard Larcher',fr,Frankreich,#e8e808,#e8e808,2,0.357963303315
 'Olivia Rodrigo',fr,USA,#18e8e8,#18e8e8,2,0.356980780559
 'Dana White',fr,USA,#18e8e8,#18e8e8,1,0.356671929500
 'Stefanie Hubig',fr,Deutschland,#335599,#335599,1,0.356643147602
