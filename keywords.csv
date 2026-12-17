@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'David Lisnard',fr,unknown,#111111,#111111,3,0.536322566866
 'Dominique de Villepin',fr,unknown,#111111,#111111,3,0.530908447354
 'Yaroslav Amosov',fr,unknown,#111111,#111111,2,0.509766951353
 'Israel Adesanya',fr,unknown,#111111,#111111,2,0.509080934496
@@ -11,13 +10,14 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kevin Vallejos',fr,unknown,#111111,#111111,2,0.502496314589
 'Robert Pattinson',fr,unknown,#111111,#111111,2,0.500914732213
 'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.497923905624
+'David Lisnard',fr,unknown,#111111,#111111,3,0.497199233200
 'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.494379189721
 'Gabriel Attal',fr,Frankreich,#e8e808,#e8e808,3,0.493963925923
+'Jean-Luc Mélenchon',fr,Frankreich,#e8e808,#e8e808,3,0.487542153389
 'Marine Tondelier',fr,unknown,#111111,#111111,3,0.486849273836
-'Jean-Luc Mélenchon',fr,Frankreich,#e8e808,#e8e808,3,0.486216447710
 'Raphaël Glucksmann',fr,unknown,#111111,#111111,3,0.485039755446
 'Karoline Leavitt',fr,unknown,#111111,#111111,3,0.480554952985
-'Bruno Retailleau',fr,Frankreich,#e8e808,#e8e808,3,0.479787370908
+'Bruno Retailleau',fr,Frankreich,#e8e808,#e8e808,3,0.480463713542
 'Donald Trump',fr,USA,#18e8e8,#18e8e8,3,0.478996569744
 'James Bond',fr,unknown,#111111,#111111,3,0.477792006608
 'François Hollande',fr,unknown,#111111,#111111,2,0.476590488916
@@ -49,12 +49,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'président de la République',fr,Frankreich,#e8e808,#e8e808,3,0.457920003923
 'Christophe Gleizes',fr,unknown,#111111,#111111,3,0.457569167724
 'Hillary Clinton',fr,USA,#18e8e8,#18e8e8,3,0.456574447903
+'Quentin Deranque',fr,unknown,#111111,#111111,3,0.456306584066
 'Michael Showalter',fr,unknown,#111111,#111111,2,0.455955919274
 'HBO Max',fr,unknown,#111111,#111111,3,0.455531466187
 'Marco Rubio',fr,USA,#18e8e8,#18e8e8,3,0.455268297673
 'Todd Blanche',fr,unknown,#111111,#111111,3,0.455194822417
 'Edouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.454939424375
-'Quentin Deranque',fr,unknown,#111111,#111111,3,0.454856248312
 'Delcy Rodriguez',fr,unknown,#111111,#111111,3,0.454806983921
 'Léa Salamé',fr,unknown,#111111,#111111,2,0.454775411763
 'Teddy Riner',fr,unknown,#111111,#111111,3,0.454716896600
