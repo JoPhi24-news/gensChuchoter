@@ -1,19 +1,19 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Dominique de Villepin',fr,unknown,#111111,#111111,3,0.530908447354
 'Yaroslav Amosov',fr,unknown,#111111,#111111,2,0.509766951353
 'Israel Adesanya',fr,unknown,#111111,#111111,2,0.509080934496
 'Navajo Stirling',fr,unknown,#111111,#111111,2,0.506497072294
 'Amanda Nunes',fr,unknown,#111111,#111111,2,0.506178297406
+'Jacques Chirac',fr,unknown,#111111,#111111,3,0.505608948269
+'Dominique de Villepin',fr,unknown,#111111,#111111,3,0.505323980251
 'Jiri Prochazka',fr,unknown,#111111,#111111,2,0.504575418411
-'Jacques Chirac',fr,unknown,#111111,#111111,3,0.504355638742
 'Eugene Bareman',fr,unknown,#111111,#111111,2,0.502947892739
 'Kevin Vallejos',fr,unknown,#111111,#111111,2,0.502496314589
 'Robert Pattinson',fr,unknown,#111111,#111111,2,0.500914732213
-'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.497923905624
-'David Lisnard',fr,unknown,#111111,#111111,3,0.497199233200
+'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.498564037222
+'David Lisnard',fr,unknown,#111111,#111111,3,0.497840812662
 'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.494379189721
 'Gabriel Attal',fr,Frankreich,#e8e808,#e8e808,3,0.493963925923
-'Jean-Luc Mélenchon',fr,Frankreich,#e8e808,#e8e808,3,0.487542153389
+'Jean-Luc Mélenchon',fr,Frankreich,#e8e808,#e8e808,3,0.489520802912
 'Marine Tondelier',fr,unknown,#111111,#111111,3,0.486849273836
 'Raphaël Glucksmann',fr,unknown,#111111,#111111,3,0.485039755446
 'Karoline Leavitt',fr,unknown,#111111,#111111,3,0.480554952985
@@ -40,12 +40,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Steve Bannon',fr,unknown,#111111,#111111,1,0.462132810389
 'Gérald Darmanin',fr,Frankreich,#e8e808,#e8e808,3,0.461624344262
 'Viktor Orban',fr,unknown,#111111,#111111,3,0.461091830253
-'Nicolas Sarkozy',fr,Frankreich,#e8e808,#e8e808,3,0.460258701861
+'Nicolas Sarkozy',fr,Frankreich,#e8e808,#e8e808,3,0.460973887977
 'Hunter Schafer',fr,unknown,#111111,#111111,2,0.459847313033
 'François Mitterrand',fr,unknown,#111111,#111111,3,0.459700707586
 'Elon Musk',fr,USA,#18e8e8,#18e8e8,3,0.459612508318
+'Premier ministre',fr,Frankreich,#e8e808,#e8e808,3,0.459181207071
 'Maria Corina Machado',fr,Venezuela,#aa3399,#aa3399,2,0.458848631920
-'Premier ministre',fr,Frankreich,#e8e808,#e8e808,3,0.458462460737
 'président de la République',fr,Frankreich,#e8e808,#e8e808,3,0.457920003923
 'Christophe Gleizes',fr,unknown,#111111,#111111,3,0.457569167724
 'Hillary Clinton',fr,USA,#18e8e8,#18e8e8,3,0.456574447903
