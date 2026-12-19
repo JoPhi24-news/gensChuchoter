@@ -1,14 +1,13 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Dominique de Villepin',fr,unknown,#111111,#111111,3,0.505323980251
 'Jiri Prochazka',fr,unknown,#111111,#111111,2,0.504575418411
 'Eugene Bareman',fr,unknown,#111111,#111111,2,0.502947892739
 'Kevin Vallejos',fr,unknown,#111111,#111111,2,0.502496314589
 'Robert Pattinson',fr,unknown,#111111,#111111,2,0.500914732213
 'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.499202889849
-'David Lisnard',fr,unknown,#111111,#111111,3,0.498481110277
+'David Lisnard',fr,unknown,#111111,#111111,3,0.499120128591
 'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.494379189721
 'Gabriel Attal',fr,Frankreich,#e8e808,#e8e808,3,0.493963925923
-'Jean-Luc Mélenchon',fr,Frankreich,#e8e808,#e8e808,3,0.489520802912
+'Jean-Luc Mélenchon',fr,Frankreich,#e8e808,#e8e808,3,0.490833326186
 'Marine Tondelier',fr,unknown,#111111,#111111,3,0.486849273836
 'Raphaël Glucksmann',fr,unknown,#111111,#111111,3,0.485039755446
 'Bruno Retailleau',fr,Frankreich,#e8e808,#e8e808,3,0.481138707385
@@ -82,14 +81,15 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Jacques Chirac',fr,unknown,#111111,#111111,3,0.444096570383
 'Vladimir Poutine',fr,Russland,#e81818,#e81818,3,0.444026730924
 'Kristi Noem',fr,unknown,#111111,#111111,3,0.443585582380
+'Dominique de Villepin',fr,unknown,#111111,#111111,3,0.443568107304
 'Nicolas Cage',fr,unknown,#111111,#111111,2,0.443563063910
 'Claire Legendre',fr,unknown,#111111,#111111,2,0.443480281736
 'Joshua Van',fr,unknown,#111111,#111111,2,0.442828066558
 'Katie Zacharia',fr,unknown,#111111,#111111,3,0.442791361020
+'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.442692107626
 'Boualem Sansal',fr,Algerien,#f43a7f,#f43a7f,3,0.442668993451
 'Nicolas Maduro',fr,unknown,#111111,#111111,2,0.442255979431
 'Abdelmadjid Tebboune',fr,unknown,#111111,#111111,2,0.442203175567
-'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.441940751390
 'My Sister',fr,unknown,#111111,#111111,1,0.441827398082
 'Kendrick Lamar',fr,USA,#18e8e8,#18e8e8,1,0.441335607597
 'Chris Soto',fr,unknown,#111111,#111111,2,0.441235111000
