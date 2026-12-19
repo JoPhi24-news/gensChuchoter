@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Amanda Nunes',fr,unknown,#111111,#111111,2,0.506178297406
 'Jacques Chirac',fr,unknown,#111111,#111111,3,0.505608948269
 'Dominique de Villepin',fr,unknown,#111111,#111111,3,0.505323980251
 'Jiri Prochazka',fr,unknown,#111111,#111111,2,0.504575418411
@@ -187,6 +186,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Usman Nurmagomedov',fr,unknown,#111111,#111111,1,0.430411527012
 'Herb Dean',fr,unknown,#111111,#111111,1,0.430331065798
 'Katie Couric',fr,unknown,#111111,#111111,1,0.430312509494
+'Amanda Nunes',fr,unknown,#111111,#111111,1,0.430251552795
 'Archie Colgan',fr,unknown,#111111,#111111,1,0.430251411218
 'David Lowery',fr,unknown,#111111,#111111,1,0.430194384304
 'Sean Strickland',fr,unknown,#111111,#111111,1,0.429979485974
