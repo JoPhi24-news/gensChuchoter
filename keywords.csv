@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Chris Weidman',fr,unknown,#111111,#111111,2,0.508226201856
 'Roman Kopylov',fr,unknown,#111111,#111111,2,0.507978302238
 'Aljamain Sterling',fr,unknown,#111111,#111111,2,0.507154429160
 'Michael Bisping',fr,unknown,#111111,#111111,2,0.503829240707
@@ -160,6 +159,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Shara Magomedov',fr,unknown,#111111,#111111,1,0.432608833747
 'Ian Machado Garry',fr,unknown,#111111,#111111,1,0.432253222026
 'Ed Gallrein',fr,unknown,#111111,#111111,1,0.432015442676
+'Chris Weidman',fr,unknown,#111111,#111111,1,0.431992271578
 'Ben Shapiro',fr,unknown,#111111,#111111,1,0.431974036422
 'Alejandro González Iñárritu',fr,unknown,#111111,#111111,1,0.431956647125
 'Sarah Ferguson',fr,unknown,#111111,#111111,1,0.431947286375
