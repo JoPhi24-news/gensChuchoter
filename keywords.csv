@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Roman Kopylov',fr,unknown,#111111,#111111,2,0.507978302238
 'Aljamain Sterling',fr,unknown,#111111,#111111,2,0.507154429160
 'Michael Bisping',fr,unknown,#111111,#111111,2,0.503829240707
 'Robert Pattinson',fr,unknown,#111111,#111111,3,0.502890309342
@@ -166,6 +165,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Piers Morgan',fr,unknown,#111111,#111111,1,0.431935752327
 'Steve Witkoff',fr,unknown,#111111,#111111,3,0.431838783291
 'Bill Maher',fr,unknown,#111111,#111111,1,0.431788174780
+'Roman Kopylov',fr,unknown,#111111,#111111,1,0.431781556902
 'Dillon Danis',fr,unknown,#111111,#111111,1,0.431753330155
 'Rosie ODonnell',fr,unknown,#111111,#111111,1,0.431723716061
 'Liveblog Irankrieg',fr,unknown,#111111,#111111,1,0.431723564655
