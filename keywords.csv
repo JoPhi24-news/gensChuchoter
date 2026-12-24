@@ -1,12 +1,12 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Robert Pattinson',fr,unknown,#111111,#111111,3,0.502890309342
+'Robert Pattinson',fr,unknown,#111111,#111111,3,0.505135865668
 'Chael Sonnen',fr,unknown,#111111,#111111,2,0.502370349060
 'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.499202889849
 'David Lisnard',fr,unknown,#111111,#111111,3,0.499120128591
+'James Bond',fr,unknown,#111111,#111111,3,0.498902129775
 'Bill Kaulitz',fr,unknown,#111111,#111111,2,0.495073428773
 'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.494379189721
 'Gabriel Attal',fr,Frankreich,#e8e808,#e8e808,3,0.493963925923
-'James Bond',fr,unknown,#111111,#111111,3,0.491143621651
 'Jean-Luc Mélenchon',fr,Frankreich,#e8e808,#e8e808,3,0.490833326186
 'Marine Tondelier',fr,unknown,#111111,#111111,3,0.486849273836
 'Raphaël Glucksmann',fr,unknown,#111111,#111111,3,0.485039755446
@@ -194,6 +194,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Amanda Nunes',fr,unknown,#111111,#111111,1,0.430251552795
 'Archie Colgan',fr,unknown,#111111,#111111,1,0.430251411218
 'David Lowery',fr,unknown,#111111,#111111,1,0.430194384304
+'Zohran Mamdani',fr,USA,#18e8e8,#18e8e8,3,0.430049909522
 'Sean Strickland',fr,unknown,#111111,#111111,1,0.429979485974
 'Sergei Pavlovich',fr,unknown,#111111,#111111,1,0.429971549835
 'Valter Walker',fr,unknown,#111111,#111111,1,0.429902130726
@@ -212,7 +213,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Yadong Song',fr,unknown,#111111,#111111,1,0.429335747982
 'Logan Paul',fr,unknown,#111111,#111111,2,0.429305294046
 'Tony Dokoupil',fr,unknown,#111111,#111111,1,0.429278844195
-'Zohran Mamdani',fr,USA,#18e8e8,#18e8e8,3,0.429273755762
 'Don Bacon',fr,unknown,#111111,#111111,1,0.429206541252
 'Khabib Nurmagomedov',fr,unknown,#111111,#111111,1,0.429061709631
 'Nick Bilton',fr,unknown,#111111,#111111,1,0.429001151593
@@ -252,6 +252,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Geraldo Rivera',fr,unknown,#111111,#111111,2,0.426802971854
 'John Cornyn',fr,unknown,#111111,#111111,1,0.426782847343
 'Josh Hokit',fr,unknown,#111111,#111111,1,0.426768379015
+'Brad Pitt',fr,USA,#18e8e8,#18e8e8,3,0.426764741062
 'Philippe Brun',fr,unknown,#111111,#111111,3,0.426646193815
 'Howie Mandel',fr,unknown,#111111,#111111,1,0.426632355671
 'Jorge Masvidal',fr,unknown,#111111,#111111,1,0.426549105530
@@ -263,7 +264,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Liveblog Ukrainekrieg',fr,unknown,#111111,#111111,1,0.426259326308
 'Virginia Giuffre',fr,USA,#18e8e8,#18e8e8,1,0.426044001502
 'Corey Lewandowski',fr,unknown,#111111,#111111,1,0.426017881406
-'Brad Pitt',fr,USA,#18e8e8,#18e8e8,3,0.425982178036
 'Chris Cuomo',fr,unknown,#111111,#111111,1,0.425955272520
 'Zack Snyder',fr,USA,#18e8e8,#18e8e8,1,0.425810492826
 'Mateusz Gamrot',fr,unknown,#111111,#111111,1,0.425789763616
@@ -396,9 +396,9 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Rachida Dati',fr,Frankreich,#e8e808,#e8e808,2,0.380523839862
 'Justin Gaethje',fr,unknown,#111111,#111111,1,0.380151242410
 'Benyamin Netanyahou',fr,Israel,#3311cc,#3311cc,2,0.379994039402
+'Javier Bardem',fr,unknown,#111111,#111111,2,0.379978082582
 'Paul Biya',fr,Kamerun,#2266cc,#2266cc,3,0.379787743340
 'Jake Paul',fr,USA,#18e8e8,#18e8e8,1,0.379627453276
-'Javier Bardem',fr,unknown,#111111,#111111,2,0.379106256648
 'Benjamin Nethanaju',fr,Israel,#3311cc,#3311cc,1,0.378183378568
 'Al Nassr',fr,SaudiArabien,#22bb66,#22bb66,2,0.378163616220
 'Markwayne Mullin',fr,unknown,#111111,#111111,1,0.378147400978
@@ -487,6 +487,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Whoopi Goldberg',fr,USA,#18e8e8,#18e8e8,1,0.364751724759
 'Henry Cejudo',fr,unknown,#111111,#111111,1,0.364560581452
 'Sherri Shepherd',fr,USA,#18e8e8,#18e8e8,1,0.364547183443
+'Christopher Nolan',fr,USA,#18e8e8,#18e8e8,3,0.364525087429
 'Mira Murati',fr,Albanien,#1167d4,#1167d4,2,0.364157784917
 'Abraham Lincoln',fr,USA,#18e8e8,#18e8e8,1,0.363995642091
 'Benny Blanco',fr,USA,#18e8e8,#18e8e8,1,0.363864557235
@@ -497,7 +498,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Charles Oliveira',fr,unknown,#111111,#111111,1,0.363726476788
 'Paul Konerko',fr,USA,#18e8e8,#18e8e8,1,0.363716750980
 'Alexander Yui',fr,unknown,#111111,#111111,1,0.363661388519
-'Christopher Nolan',fr,USA,#18e8e8,#18e8e8,3,0.363624804730
 'Mauricio Ruffy',fr,unknown,#111111,#111111,1,0.363465934665
 'Nanon Williams',fr,unknown,#111111,#111111,1,0.363268269869
 'Shavkat Rakhmonov',fr,unknown,#111111,#111111,1,0.363145282841
