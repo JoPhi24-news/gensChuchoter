@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Aljamain Sterling',fr,unknown,#111111,#111111,2,0.507154429160
 'Michael Bisping',fr,unknown,#111111,#111111,2,0.503829240707
 'Robert Pattinson',fr,unknown,#111111,#111111,3,0.502890309342
 'Chael Sonnen',fr,unknown,#111111,#111111,2,0.502370349060
@@ -180,6 +179,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'James Gunn',fr,USA,#18e8e8,#18e8e8,2,0.431239650337
 'Manuela Schwesig',fr,unknown,#111111,#111111,1,0.431160879197
 'Lisa Müller',fr,unknown,#111111,#111111,1,0.431109635953
+'Aljamain Sterling',fr,unknown,#111111,#111111,1,0.431081264786
 'Carlos Ulberg',fr,unknown,#111111,#111111,1,0.431050915938
 'Magomed Ankalaev',fr,unknown,#111111,#111111,1,0.431006620588
 'Bogdan Guskov',fr,unknown,#111111,#111111,1,0.431005981098
