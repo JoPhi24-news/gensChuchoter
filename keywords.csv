@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Michael Bisping',fr,unknown,#111111,#111111,2,0.503829240707
 'Robert Pattinson',fr,unknown,#111111,#111111,3,0.502890309342
 'Chael Sonnen',fr,unknown,#111111,#111111,2,0.502370349060
 'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.499202889849
@@ -230,6 +229,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kelly Ripa',fr,unknown,#111111,#111111,1,0.428539557483
 'Kerstin Ott',fr,unknown,#111111,#111111,1,0.428527482215
 'Charles Spencer',fr,unknown,#111111,#111111,1,0.428430130505
+'Michael Bisping',fr,unknown,#111111,#111111,1,0.428254854601
 'Gable Steveson',fr,unknown,#111111,#111111,1,0.428249025337
 'Liveblog USA',fr,unknown,#111111,#111111,1,0.428244120085
 'Abby Phillip',fr,unknown,#111111,#111111,1,0.428193937791
