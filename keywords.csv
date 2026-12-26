@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Gabriel Attal',fr,Frankreich,#e8e808,#e8e808,3,0.497191220552
 'Bill Kaulitz',fr,unknown,#111111,#111111,2,0.495073428773
 'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.495026403194
 'James Bond',fr,unknown,#111111,#111111,3,0.494818446923
@@ -13,7 +12,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'François Hollande',fr,unknown,#111111,#111111,2,0.476590488916
 'Daniel Siad',fr,unknown,#111111,#111111,2,0.475844072400
 'Baptiste Marteau',fr,unknown,#111111,#111111,2,0.473264406632
-'David Lisnard',fr,unknown,#111111,#111111,3,0.472284176715
+'David Lisnard',fr,unknown,#111111,#111111,3,0.472975469172
 'Jon Ossoff',fr,unknown,#111111,#111111,3,0.471803969376
 'Emmanuel Macron',fr,Frankreich,#e8e808,#e8e808,3,0.471595047264
 'Volodymyr Zelensky',fr,Ukraine,#e818e8,#e818e8,3,0.468795910619
@@ -154,6 +153,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Scott Jennings',fr,unknown,#111111,#111111,1,0.432648526862
 'Shara Magomedov',fr,unknown,#111111,#111111,1,0.432608833747
 'Ian Machado Garry',fr,unknown,#111111,#111111,1,0.432253222026
+'Gabriel Attal',fr,Frankreich,#e8e808,#e8e808,3,0.432112747015
 'Ed Gallrein',fr,unknown,#111111,#111111,1,0.432015442676
 'Chris Weidman',fr,unknown,#111111,#111111,1,0.431992271578
 'Ben Shapiro',fr,unknown,#111111,#111111,1,0.431974036422
