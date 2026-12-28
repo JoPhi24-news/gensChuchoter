@@ -1,364 +1,359 @@
 ,phrase,label,sentiment,subjectivity,language,count
-PS,PS,ORG,0.07588839229766647,0.25482857196566877,fr,62
-RN,RN,ORG,0.04332654510060171,0.18982504288164667,fr,53
-Parti socialiste,Parti socialiste,ORG,0.03183819920094431,0.11807652714025264,fr,45
-Rassemblement national,Rassemblement national,ORG,0.05486032838689089,0.11405651327838828,fr,40
-Écologistes,Écologistes,ORG,0.011529009304871374,0.13088765736179525,fr,29
-Sénat,Sénat,ORG,0.10757368718238282,0.12166384340297384,fr,23
-BFMTV,BFMTV,ORG,0.10531934523809525,0.1282154761904762,fr,20
-TF1,TF1,ORG,0.05442287537024378,0.08367281840966054,fr,19
-LCI,LCI,ORG,0.15057407407407408,0.1497962962962963,fr,15
-Assemblée nationale,Assemblée nationale,ORG,0.046211826599326614,0.12044943482443486,fr,15
-»,»,ORG,0.13136309523809522,0.26702976190476185,fr,14
-ONU,ONU,ORG,0.17886324786324787,0.1396153846153846,fr,13
-Ecologistes,Ecologistes,ORG,-0.037385281385281376,0.1168939393939394,fr,11
-Nouvelle Énergie,Nouvelle Énergie,ORG,0.09378305785123969,0.30872245179063357,fr,11
-France 2,France 2,ORG,0.06083333333333334,0.13814814814814813,fr,9
-Fox News,Fox News,ORG,0.07383801383801385,0.09695512820512821,fr,9
+RN,RN,ORG,0.05150727312810646,0.19043537892148998,fr,54
+PS,PS,ORG,0.0801614053217314,0.2971084893367502,fr,46
+Rassemblement national,Rassemblement national,ORG,0.0626673990939616,0.12152552482239987,fr,40
+Parti socialiste,Parti socialiste,ORG,0.03217065312766671,0.11998044543859021,fr,39
+Écologistes,Écologistes,ORG,0.06084934807256236,0.1492208049886621,fr,28
+BFMTV,BFMTV,ORG,0.09801758658008658,0.12905952380952385,fr,22
+Sénat,Sénat,ORG,0.10216428571428574,0.13115079365079368,fr,20
+TF1,TF1,ORG,0.061119684237331294,0.08802648332060099,fr,17
+Assemblée nationale,Assemblée nationale,ORG,0.04558409992784994,0.11952915635951353,fr,14
+»,»,ORG,0.12245616883116885,0.2660557359307359,fr,14
+Nouvelle Énergie,Nouvelle Énergie,ORG,0.10181643356643356,0.3081497668997669,fr,13
+LCI,LCI,ORG,0.15324999999999997,0.1565555555555556,fr,10
+RTL,RTL,ORG,0.09606349206349206,0.13984126984126985,fr,9
 AMF,AMF,ORG,0.040833333333333326,0.21039285714285713,fr,9
-U2,U2,ORG,0.2806481481481482,0.2841049382716049,fr,9
+Fox News,Fox News,ORG,0.07383801383801385,0.09695512820512821,fr,9
 Beatles,Beatles,ORG,0.05475925925925927,0.2624074074074074,fr,9
-Association des maires de France,Association des maires de France,ORG,0.0419375,0.20373611111111112,fr,8
 France Inter,France Inter,ORG,-0.03785714285714285,0.13623511904761904,fr,8
-RTL,RTL,ORG,0.08232142857142857,0.14732142857142858,fr,8
-France Télévisions,France Télévisions,ORG,0.12939965986394558,0.14148809523809522,fr,7
-Assemblée,Assemblée,ORG,0.020941661513090088,0.09230880230880233,fr,7
+PCF,PCF,ORG,0.08237152777777779,0.15987847222222223,fr,8
+Association des maires de France,Association des maires de France,ORG,0.0419375,0.20373611111111112,fr,8
+IO Interactive,IO Interactive,ORG,0.12955357142857143,0.1563690476190476,fr,8
 Démocrates,Démocrates,ORG,0.044063492063492075,0.1214484126984127,fr,7
-Parti démocrate,Parti démocrate,ORG,0.07412337662337663,0.12136363636363637,fr,7
+France Télévisions,France Télévisions,ORG,0.12939965986394558,0.14148809523809522,fr,7
+France 2,France 2,ORG,0.07892857142857143,0.14940476190476187,fr,7
 Les Écologistes,Les Écologistes,ORG,-0.02312962962962963,0.1190740740740741,fr,6
-PCF,PCF,ORG,0.11593981481481481,0.15761574074074075,fr,6
-Samedi,Samedi,ORG,0.01180555555555556,0.16597222222222222,fr,6
 Républicains,Républicains,ORG,0.12482323232323234,0.09513257575757576,fr,6
+Assemblée,Assemblée,ORG,0.007765271765271767,0.0928787878787879,fr,6
+Sécurité sociale,Sécurité sociale,ORG,0.11681553631553632,0.10879509379509379,fr,6
 BCE,BCE,ORG,0.03523809523809524,0.15,fr,6
-EDITO,EDITO,ORG,0.1337074175824176,0.10730769230769233,fr,5
-SRU,SRU,ORG,0.093,0.10200000000000001,fr,5
-Google,Google,ORG,0.09741666666666667,0.07458333333333332,fr,5
+Dauphiné Libéré,Dauphiné Libéré,ORG,0.21073333333333336,0.17633333333333334,fr,5
 Election,Election,ORG,0.11200000000000002,0.09666666666666665,fr,5
-Sécurité sociale,Sécurité sociale,ORG,0.12303578643578643,0.09341125541125542,fr,5
+Service Relations Clients,Service Relations Clients,ORG,0.21073333333333336,0.17633333333333334,fr,5
+SRU,SRU,ORG,0.093,0.10200000000000001,fr,5
+007 First Light,007 First Light,ORG,0.279,0.168,fr,5
+Parti démocrate,Parti démocrate,ORG,0.0445,0.119,fr,5
 YouGov,YouGov,ORG,0.1024,0.16366666666666668,fr,5
-X,X,ORG,-0.05981818181818181,0.12606060606060607,fr,5
-Keisha Lance Bottoms,Keisha Lance Bottoms,ORG,0.14275,0.12875,fr,4
-Parlement,Parlement,ORG,0.07236111111111113,0.10972222222222223,fr,4
-Dauphiné Libéré,Dauphiné Libéré,ORG,0.21341666666666667,0.14541666666666667,fr,4
-Service Relations Clients,Service Relations Clients,ORG,0.21341666666666667,0.14541666666666667,fr,4
-Ve République »,Ve République »,ORG,-0.005228174603174603,0.17755952380952378,fr,4
-Ipsos,Ipsos,ORG,0.09849999999999998,0.10166666666666667,fr,4
-AFP,AFP,ORG,0.09095833333333334,0.15625,fr,4
-OpinionWay,OpinionWay,ORG,0.14154761904761906,0.11264880952380951,fr,4
-Radio France,Radio France,ORG,-0.0035714285714285704,0.04107142857142857,fr,4
-Chambre des représentants,Chambre des représentants,ORG,0.10767045454545457,0.125,fr,4
-dÉdouard,dÉdouard,ORG,0.07508333333333334,0.9824999999999999,fr,4
-MAGA,MAGA,ORG,0.09666666666666666,0.10625000000000001,fr,4
-Warner Bros,Warner Bros,ORG,0.17812500000000003,0.22083333333333333,fr,4
-LR,LR,ORG,0.11344318181818182,0.08446969696969697,fr,4
-Odoxa,Odoxa,ORG,0.07481421356421356,0.08861832611832612,fr,4
-Libération,Libération,ORG,0.1713888888888889,0.10833333333333334,fr,4
-TF1 ,TF1 ,ORG,0.07970634920634921,0.16214285714285714,fr,4
+Google,Google,ORG,0.09741666666666667,0.07458333333333332,fr,5
+EDITO,EDITO,ORG,0.1337074175824176,0.10730769230769233,fr,5
+dÉdouard,dÉdouard,ORG,0.07984444444444445,0.8526666666666666,fr,5
 Toluna,Toluna,ORG,-0.12473214285714285,0.17857142857142858,fr,4
-Public Sénat,Public Sénat,ORG,0.05342532467532467,0.05957792207792208,fr,4
+MAGA,MAGA,ORG,0.09666666666666666,0.10625000000000001,fr,4
+Ve République »,Ve République »,ORG,-0.005228174603174603,0.17755952380952378,fr,4
+OpinionWay,OpinionWay,ORG,0.14154761904761906,0.11264880952380951,fr,4
+Samedi,Samedi,ORG,-0.030625,0.146875,fr,4
+Chambre des représentants,Chambre des représentants,ORG,0.10767045454545457,0.125,fr,4
+Ipsos,Ipsos,ORG,0.09849999999999998,0.10166666666666667,fr,4
+X,X,ORG,-0.09977272727272726,0.11590909090909092,fr,4
 CPI,CPI,ORG,0.16599999999999998,0.018214285714285718,fr,4
+Odoxa,Odoxa,ORG,0.07481421356421356,0.08861832611832612,fr,4
+Radio France,Radio France,ORG,-0.0035714285714285704,0.04107142857142857,fr,4
+BYD,BYD,ORG,0.066125,0.18125,fr,4
 VIDEO,VIDEO,ORG,0.0375,0.060000000000000005,fr,4
-The Social Network,The Social Network,ORG,0.19625,0.19999999999999998,fr,3
-LFI,LFI,ORG,0.09388888888888887,0.05555555555555555,fr,3
-SpaceX,SpaceX,ORG,-0.027939393939393934,0.025454545454545466,fr,3
-BVA,BVA,ORG,0.13999999999999999,0.08888888888888889,fr,3
-Banque centrale européenne,Banque centrale européenne,ORG,0.07568253968253967,0.12166666666666666,fr,3
-Banque de France,Banque de France,ORG,-0.011111111111111112,0.0,fr,3
-Le Figaro,Le Figaro,ORG,0.10937037037037038,0.09966666666666667,fr,3
-Amazon MGM Studios,Amazon MGM Studios,ORG,0.015555555555555557,0.027777777777777776,fr,3
-IO Interactive,IO Interactive,ORG,0.25047619047619046,0.13333333333333333,fr,3
-ministre de l'Intérieur,ministre de l'Intérieur,ORG,-0.09527777777777778,0.11583333333333334,fr,3
-Union européenne,Union européenne,ORG,0.06180555555555556,0.05555555555555555,fr,3
-Marine,Marine,ORG,0.11181318681318682,0.10865384615384614,fr,3
-coprésident de Place publique,coprésident de Place publique,ORG,0.020624999999999994,0.09166666666666667,fr,3
-OTAN,OTAN,ORG,0.03407407407407407,0.06666666666666667,fr,3
-M6,M6,ORG,0.09285714285714287,0.09285714285714286,fr,3
-CFDT,CFDT,ORG,0.21723809523809523,0.12666666666666668,fr,3
-Républicain,Républicain,ORG,0.06407407407407407,0.05277777777777778,fr,3
-Les Républicains,Les Républicains,ORG,0.10857575757575759,1.2105555555555554,fr,3
-"AFP
-","AFP
-",ORG,0.1827792207792208,0.29285714285714287,fr,3
-Etat,Etat,ORG,0.060940170940170936,0.13653846153846153,fr,3
-FMI,FMI,ORG,0.02918803418803419,0.14871794871794874,fr,3
+Ecologistes,Ecologistes,ORG,0.0554047619047619,0.11357142857142857,fr,4
+Amazon MGM Studios,Amazon MGM Studios,ORG,-0.0004761904761904738,0.03511904761904762,fr,4
+ONU,ONU,ORG,0.20875,0.11249999999999999,fr,4
+Keisha Lance Bottoms,Keisha Lance Bottoms,ORG,0.14275,0.12875,fr,4
+Libération,Libération,ORG,0.1713888888888889,0.10833333333333334,fr,4
+Public Sénat,Public Sénat,ORG,0.05342532467532467,0.05957792207792208,fr,4
+AFP,AFP,ORG,0.09095833333333334,0.15625,fr,4
+M6,M6,ORG,0.12114285714285716,0.08964285714285715,fr,4
 Gorafi News Network,Gorafi News Network,ORG,0.1486111111111111,0.23888888888888885,fr,3
-BYD,BYD,ORG,0.012500000000000002,0.11666666666666665,fr,3
+Les Républicains,Les Républicains,ORG,0.12221212121212122,1.242121212121212,fr,3
+Parlement,Parlement,ORG,0.04814814814814814,0.11666666666666668,fr,3
+OTAN,OTAN,ORG,0.03407407407407407,0.06666666666666667,fr,3
+Marine,Marine,ORG,0.11181318681318682,0.10865384615384614,fr,3
+BVA,BVA,ORG,0.13999999999999999,0.08888888888888889,fr,3
+Etat,Etat,ORG,0.060940170940170936,0.13653846153846153,fr,3
+Républicain,Républicain,ORG,0.06407407407407407,0.05277777777777778,fr,3
+Nouvelle Energie,Nouvelle Energie,ORG,0.09803703703703703,0.10274074074074074,fr,3
+FMI,FMI,ORG,0.02918803418803419,0.14871794871794874,fr,3
+SpaceX,SpaceX,ORG,-0.027939393939393934,0.025454545454545466,fr,3
+Banque centrale européenne,Banque centrale européenne,ORG,0.07568253968253967,0.12166666666666666,fr,3
+The Social Network,The Social Network,ORG,0.19625,0.19999999999999998,fr,3
+ministre de l'Intérieur,ministre de l'Intérieur,ORG,-0.09527777777777778,0.11583333333333334,fr,3
+LR,LR,ORG,0.0915909090909091,0.0792929292929293,fr,3
+Le Figaro,Le Figaro,ORG,0.10937037037037038,0.09966666666666667,fr,3
+Sécu,Sécu,ORG,0.121031746031746,0.12380952380952381,fr,3
+CFDT,CFDT,ORG,0.21723809523809523,0.12666666666666668,fr,3
+coprésident de Place publique,coprésident de Place publique,ORG,0.020624999999999994,0.09166666666666667,fr,3
+Génération Écologie,Génération Écologie,ORG,0.13666666666666666,0.21555555555555553,fr,3
+TF1 ,TF1 ,ORG,0.13923809523809524,0.12333333333333334,fr,3
+Warner Bros,Warner Bros,ORG,0.12638888888888888,0.14444444444444443,fr,3
+Figaro,Figaro,ORG,0.015833333333333335,0.008333333333333333,fr,3
 Starlink,Starlink,ORG,-0.013198653198653201,0.025454545454545466,fr,3
-ESSENTIEL,ESSENTIEL,ORG,0.034318181818181824,0.096875,fr,2
-Aix,Aix,ORG,0.13846153846153847,0.025,fr,2
-France TV,France TV,ORG,0.15899999999999997,0.075,fr,2
-La Gauche républicaine et socialiste,La Gauche républicaine et socialiste,ORG,0.051176470588235295,0.052941176470588235,fr,2
-Parti Socialiste,Parti Socialiste,ORG,-0.04,0.02,fr,2
-Otan,Otan,ORG,0.10928571428571429,0.04,fr,2
-Cour pénale internationale,Cour pénale internationale,ORG,0.16599999999999998,0.010714285714285714,fr,2
-Alliance atlantique,Alliance atlantique,ORG,0.0717857142857143,0.06999999999999999,fr,2
-LENIN,LENIN,ORG,0.08499999999999999,0.049999999999999996,fr,2
-Nouvel Obs ,Nouvel Obs ,ORG,0.11430555555555556,0.08888888888888889,fr,2
-Die Linke,Die Linke,ORG,-0.008,0.11000000000000003,fr,2
-Nouvel Obs,Nouvel Obs,ORG,0.06363636363636363,0.03636363636363637,fr,2
-Salon des maires,Salon des maires,ORG,0.0,0.0,fr,2
-Nouvelle Énergie et celui de La France,Nouvelle Énergie et celui de La France,ORG,0.060000000000000005,0.11666666666666667,fr,2
-IDL,IDL,ORG,-0.028571428571428574,0.03571428571428571,fr,2
-lurne,lurne,ORG,0.26875,0.125,fr,2
-Éducation nationale,Éducation nationale,ORG,0.15685714285714286,0.03928571428571429,fr,2
+LFI,LFI,ORG,0.09388888888888887,0.05555555555555555,fr,3
+Banque de France,Banque de France,ORG,-0.011111111111111112,0.0,fr,3
+ministre de l’Économie,ministre de l’Économie,ORG,0.17292857142857143,0.16785714285714287,fr,2
+MMA,MMA,ORG,0.009090909090909089,0.06454545454545456,fr,2
+Le Monde,Le Monde,ORG,0.02033333333333333,0.07,fr,2
+CGT,CGT,ORG,0.08160714285714285,0.05357142857142858,fr,2
+The Take,The Take,ORG,0.595,0.2875,fr,2
 Affaires étrangères,Affaires étrangères,ORG,-0.06666666666666667,0.09583333333333333,fr,2
 Cour des comptes,Cour des comptes,ORG,0.00928571428571429,0.11107142857142857,fr,2
-The Take,The Take,ORG,0.595,0.2875,fr,2
-Time,Time,ORG,0.02111111111111112,0.09166666666666666,fr,2
-Nouvelle Energie,Nouvelle Energie,ORG,0.1265,0.093,fr,2
-GABRIEL,GABRIEL,ORG,-0.009333333333333343,0.08499999999999999,fr,2
-Nouvel Obs »,Nouvel Obs »,ORG,0.13749999999999998,0.21666666666666665,fr,2
-Congrès des maires de France,Congrès des maires de France,ORG,0.054000000000000006,0.1,fr,2
 UE,UE,ORG,0.026875000000000007,0.10625000000000001,fr,2
-Harris Interactive,Harris Interactive,ORG,-0.39375,0.2,fr,2
-La France Humaniste,La France Humaniste,ORG,0.21600000000000003,0.04,fr,2
+Éducation nationale,Éducation nationale,ORG,0.15685714285714286,0.03928571428571429,fr,2
+Nouvel Obs,Nouvel Obs,ORG,0.06363636363636363,0.03636363636363637,fr,2
 parti Renaissance,parti Renaissance,ORG,-0.1,0.05,fr,2
-Figaro,Figaro,ORG,0.0,0.0,fr,2
-les Verts,les Verts,ORG,0.024999999999999998,0.01,fr,2
-American Jewish Committee,American Jewish Committee,ORG,0.007200000000000001,0.08499999999999999,fr,2
-Libre Journal,Libre Journal,ORG,0.15166666666666667,0.06666666666666667,fr,2
-Salon du Made in France,Salon du Made in France,ORG,0.0,0.0,fr,2
-ministre de la Santé,ministre de la Santé,ORG,0.06041666666666666,0.10833333333333334,fr,2
-parti Démocrate,parti Démocrate,ORG,0.08769230769230771,0.08461538461538462,fr,2
-CGT,CGT,ORG,0.08160714285714285,0.05357142857142858,fr,2
-Gauche républicaine et socialiste,Gauche républicaine et socialiste,ORG,0.04081818181818182,0.06363636363636364,fr,2
-007 First Light,007 First Light,ORG,0.3,0.1,fr,2
-HBO,HBO,ORG,0.269,0.20250000000000004,fr,2
-Suivez,Suivez,ORG,0.0886111111111111,0.041666666666666664,fr,2
-Papamobile,Papamobile,ORG,0.09277777777777778,0.11388888888888887,fr,2
-BFM Politique,BFM Politique,ORG,-0.04181818181818182,0.009090909090909092,fr,2
-cinq Oscars,cinq Oscars,ORG,0.09142857142857143,0.22142857142857145,fr,2
-Mercedes,Mercedes,ORG,0.09277777777777778,0.11388888888888887,fr,2
-des Verts,des Verts,ORG,0.12637500000000002,0.14214285714285715,fr,2
-HuffPost,HuffPost,ORG,0.09470833333333334,0.05000000000000001,fr,2
-The Athletic,The Athletic,ORG,0.0072727272727272745,0.12227272727272727,fr,2
-Georgetown,Georgetown,ORG,0.07,0.08928571428571429,fr,2
-MMA,MMA,ORG,0.009090909090909089,0.06454545454545456,fr,2
-Digital por R$,Digital por R$,ORG,0.0,0.0,fr,2
-MGM,MGM,ORG,0.17905844155844158,0.14772727272727273,fr,2
-Orban,Orban,ORG,0.09150000000000001,0.045,fr,2
-les Beatles,les Beatles,ORG,-0.030624999999999982,0.21875,fr,2
-Le Monde,Le Monde,ORG,0.02033333333333333,0.07,fr,2
-ministère de la Justice étasunien,ministère de la Justice étasunien,ORG,0.1,0.0,fr,2
+France 3,France 3,ORG,0.0,0.0,fr,2
+Time,Time,ORG,0.02111111111111112,0.09166666666666666,fr,2
+Union européenne,Union européenne,ORG,0.042708333333333334,0.008333333333333333,fr,2
+Congrès des maires de France,Congrès des maires de France,ORG,0.054000000000000006,0.1,fr,2
 The Social Reckoning,The Social Reckoning,ORG,0.19625,0.15,fr,2
-MGM Studios,MGM Studios,ORG,0.15233333333333332,0.041666666666666664,fr,2
-Assemblée générale de,Assemblée générale de,ORG,-0.03333333333333333,0.05833333333333333,fr,2
+Salon des maires,Salon des maires,ORG,0.0,0.0,fr,2
+parti Démocrate,parti Démocrate,ORG,0.08769230769230771,0.08461538461538462,fr,2
+Nouvel Obs »,Nouvel Obs »,ORG,0.13749999999999998,0.21666666666666665,fr,2
+ministre de la Santé,ministre de la Santé,ORG,0.06041666666666666,0.10833333333333334,fr,2
+Salon du Made in France,Salon du Made in France,ORG,0.0,0.0,fr,2
+Suivez,Suivez,ORG,0.0886111111111111,0.041666666666666664,fr,2
+Libre Journal,Libre Journal,ORG,0.15166666666666667,0.06666666666666667,fr,2
+France TV,France TV,ORG,0.15899999999999997,0.075,fr,2
 PLF,PLF,ORG,0.022777777777777775,0.06000000000000001,fr,2
-MTV,MTV,ORG,0.18955357142857143,0.09062500000000001,fr,2
-X.,X.,ORG,0.1,0.0,fr,2
-Beyoncé,Beyoncé,ORG,0.130625,0.12187500000000001,fr,2
+Toluna Harris Interactive,Toluna Harris Interactive,ORG,0.16987500000000003,0.04,fr,2
+American Jewish Committee,American Jewish Committee,ORG,0.007200000000000001,0.08499999999999999,fr,2
+GABRIEL,GABRIEL,ORG,-0.009333333333333343,0.08499999999999999,fr,2
+L’Express,L’Express,ORG,0.20925000000000002,0.04,fr,2
+les Verts,les Verts,ORG,0.024999999999999998,0.01,fr,2
+"AFP
+","AFP
+",ORG,0.23871428571428574,0.225,fr,2
 Renee Good,Renee Good,ORG,0.08,0.05,fr,2
-Nations unies,Nations unies,ORG,0.14172222222222222,0.058333333333333334,fr,2
+Harris Interactive,Harris Interactive,ORG,-0.39375,0.2,fr,2
+LENIN,LENIN,ORG,0.08499999999999999,0.049999999999999996,fr,2
+BFM Politique,BFM Politique,ORG,-0.04181818181818182,0.009090909090909092,fr,2
+La France Humaniste,La France Humaniste,ORG,0.21600000000000003,0.04,fr,2
+GPT-6.3 Astra,GPT-6.3 Astra,ORG,-0.10000000000000002,0.10833333333333332,fr,2
+Aix,Aix,ORG,0.13846153846153847,0.025,fr,2
+Otan,Otan,ORG,0.10928571428571429,0.04,fr,2
+Alliance atlantique,Alliance atlantique,ORG,0.0717857142857143,0.06999999999999999,fr,2
+ESSENTIEL,ESSENTIEL,ORG,0.034318181818181824,0.096875,fr,2
+La Gauche républicaine et socialiste,La Gauche républicaine et socialiste,ORG,0.051176470588235295,0.052941176470588235,fr,2
+Nouvelle Énergie et celui de La France,Nouvelle Énergie et celui de La France,ORG,0.060000000000000005,0.11666666666666667,fr,2
+cinq Oscars,cinq Oscars,ORG,0.09142857142857143,0.22142857142857145,fr,2
+Nouvel Obs ,Nouvel Obs ,ORG,0.11430555555555556,0.08888888888888889,fr,2
+Luna,Luna,ORG,0.41250000000000003,0.15000000000000002,fr,2
+Parti Socialiste,Parti Socialiste,ORG,-0.04,0.02,fr,2
+Gauche républicaine et socialiste,Gauche républicaine et socialiste,ORG,0.04081818181818182,0.06363636363636364,fr,2
+Cour pénale internationale,Cour pénale internationale,ORG,0.16599999999999998,0.010714285714285714,fr,2
+MGM,MGM,ORG,0.17905844155844158,0.14772727272727273,fr,2
+lurne,lurne,ORG,0.26875,0.125,fr,2
+IDL,IDL,ORG,-0.028571428571428574,0.03571428571428571,fr,2
+École Polytechnique,École Polytechnique,ORG,0.125,0.0,fr,1
+nénette,nénette,ORG,0.06833333333333333,0.0,fr,1
+Association des Maires de France,Association des Maires de France,ORG,0.05,0.0,fr,1
+CDD,CDD,ORG,0.14600000000000002,0.0,fr,1
+Huf,Huf,ORG,-0.10000000000000002,0.0,fr,1
+ministre de la Justice,ministre de la Justice,ORG,-0.046,0.0,fr,1
+SS,SS,ORG,0.003999999999999995,0.0,fr,1
 Nouvelle énergie,Nouvelle énergie,ORG,-0.005,0.0,fr,1
-L’Express,L’Express,ORG,0.21250000000000002,0.0,fr,1
-Toluna Harris Interactive,Toluna Harris Interactive,ORG,0.13375000000000004,0.0,fr,1
+Top Gun Maverick,Top Gun Maverick,ORG,0.040999999999999995,0.0,fr,1
+Miss Nord,Miss Nord,ORG,0.04000000000000001,0.0,fr,1
+ESCP,ESCP,ORG,0.0857142857142857,0.0,fr,1
+Nouvelle Énergie serre des dizaines de mains,Nouvelle Énergie serre des dizaines de mains,ORG,0.20500000000000002,0.0,fr,1
+Fabien Rouss,Fabien Rouss,ORG,0.11777777777777779,0.0,fr,1
+Eurexpo Lyon,Eurexpo Lyon,ORG,0.20500000000000002,0.0,fr,1
+Parti communiste ardéchois,Parti communiste ardéchois,ORG,-0.018333333333333333,0.0,fr,1
+Nouvelle Énergie et maire de Cannes,Nouvelle Énergie et maire de Cannes,ORG,0.20500000000000002,0.0,fr,1
+FN,FN,ORG,0.08,0.0,fr,1
+Canon Français,Canon Français,ORG,0.25555555555555554,0.0,fr,1
+Rassemblement nationale,Rassemblement nationale,ORG,-0.06000000000000001,0.0,fr,1
+The New York Times,The New York Times,ORG,0.1622222222222222,0.0,fr,1
+MoDem,MoDem,ORG,0.16999999999999998,0.0,fr,1
+Aston ,Aston ,ORG,0.13954545454545456,0.0,fr,1
+Les CDD,Les CDD,ORG,0.14600000000000002,0.0,fr,1
+Aston Martin,Aston Martin,ORG,0.13954545454545456,0.0,fr,1
+dIO Interactive,dIO Interactive,ORG,0.24,0.0,fr,1
+MGM Studios,MGM Studios,ORG,0.04666666666666667,0.0,fr,1
+First Light,First Light,ORG,-0.03,0.0,fr,1
+Corriere della Sera,Corriere della Sera,ORG,0.07375,0.0,fr,1
+Front national de Jean,Front national de Jean,ORG,0.09363636363636364,0.0,fr,1
+REUTERS,REUTERS,ORG,0.19333333333333336,0.0,fr,1
+Écologistes ,Écologistes ,ORG,-0.23272727272727273,0.0,fr,1
+Tokio Hotel ,Tokio Hotel ,ORG,0.01625,0.0,fr,1
+Bayern Munich,Bayern Munich,ORG,0.01625,0.0,fr,1
 Nouvelle Énergie”,Nouvelle Énergie”,ORG,0.21714285714285714,0.0,fr,1
+Press Club,Press Club,ORG,0.13888888888888887,0.0,fr,1
 Bond</li><li,Bond</li><li,ORG,0.074,0.0,fr,1
 Retraites,Retraites,ORG,0.16625,0.0,fr,1
-Congrès des maires,Congrès des maires,ORG,0.0,0.0,fr,1
-The New York Times,The New York Times,ORG,0.20444444444444446,0.0,fr,1
-Écologistes et Démocrates,Écologistes et Démocrates,ORG,0.041111111111111126,0.0,fr,1
-MoDem,MoDem,ORG,0.16999999999999998,0.0,fr,1
-ministre de la Justice,ministre de la Justice,ORG,-0.046,0.0,fr,1
-Association des Maires de France,Association des Maires de France,ORG,0.05,0.0,fr,1
-Assemblée générale des Nations unies,Assemblée générale des Nations unies,ORG,0.20444444444444446,0.0,fr,1
+"Marvel Studios
+","Marvel Studios
+",ORG,0.23999999999999996,0.0,fr,1
 Crépol,Crépol,ORG,0.20666666666666667,0.0,fr,1
-Aston Martin,Aston Martin,ORG,0.13954545454545456,0.0,fr,1
-sécharpent,sécharpent,ORG,-0.054000000000000006,0.0,fr,1
-Les Restos,Les Restos,ORG,0.202,0.0,fr,1
-MTV VMA,MTV VMA,ORG,0.4266666666666667,0.0,fr,1
-ministère israélien des Affaires étrangères,ministère israélien des Affaires étrangères,ORG,-0.21200000000000002,0.0,fr,1
-Salon Made in France,Salon Made in France,ORG,0.26,0.0,fr,1
-désor,désor,ORG,0.25799999999999995,0.0,fr,1
-» Son,» Son,ORG,-0.07428571428571427,0.0,fr,1
-Fondapol,Fondapol,ORG,0.007200000000000001,0.0,fr,1
-The Washington Post,The Washington Post,ORG,0.10857142857142857,0.0,fr,1
-AJC,AJC,ORG,0.007200000000000001,0.0,fr,1
-ALAMY,ALAMY,ORG,0.06846153846153845,0.0,fr,1
-lun radical,lun radical,ORG,-0.054000000000000006,0.0,fr,1
-Entreprise & Cité,Entreprise & Cité,ORG,0.18142857142857144,0.0,fr,1
-Aston ,Aston ,ORG,0.13954545454545456,0.0,fr,1
-TotalE,TotalE,ORG,0.27499999999999997,0.0,fr,1
-Fondation des femmes Anne,Fondation des femmes Anne,ORG,0.06,0.0,fr,1
-EBRA,EBRA,ORG,0.025000000000000005,0.0,fr,1
-lAFP,lAFP,ORG,0.06666666666666667,0.0,fr,1
-Écologistes Marine Tondelier,Écologistes Marine Tondelier,ORG,-0.10666666666666667,0.0,fr,1
-Place,Place,ORG,-0.07142857142857142,0.0,fr,1
-» appeared first,» appeared first,ORG,0.21250000000000002,0.0,fr,1
-nénette,nénette,ORG,0.06833333333333333,0.0,fr,1
-Écologistes ,Écologistes ,ORG,-0.23272727272727273,0.0,fr,1
-Corriere della Sera,Corriere della Sera,ORG,0.07375,0.0,fr,1
-École Polytechnique,École Polytechnique,ORG,0.125,0.0,fr,1
-Unesco,Unesco,ORG,0.10999999999999997,0.0,fr,1
-médaillé olympique,médaillé olympique,ORG,0.25,0.0,fr,1
-dIl Foglio,dIl Foglio,ORG,0.06666666666666667,0.0,fr,1
-Parti socialiste de lavoir,Parti socialiste de lavoir,ORG,-0.02666666666666667,0.0,fr,1
+Congrès des maires,Congrès des maires,ORG,0.0,0.0,fr,1
+De,De,ORG,0.048,0.0,fr,1
+Écologistes et Démocrates,Écologistes et Démocrates,ORG,0.041111111111111126,0.0,fr,1
+The post Avant Avengers,The post Avant Avengers,ORG,0.23999999999999996,0.0,fr,1
 université de l'Illinois,université de l'Illinois,ORG,0.11416666666666664,0.0,fr,1
-Cato Institute,Cato Institute,ORG,0.11416666666666664,0.0,fr,1
-Sécu,Sécu,ORG,0.19166666666666665,0.0,fr,1
-Forbes,Forbes,ORG,0.0,0.0,fr,1
-Le Nouv,Le Nouv,ORG,0.09642857142857142,0.0,fr,1
-4V,4V,ORG,-0.028571428571428574,0.0,fr,1
-institut Odoxa,institut Odoxa,ORG,0.11466666666666665,0.0,fr,1
-Les Échos,Les Échos,ORG,0.19285714285714287,0.0,fr,1
-Radio Classique,Radio Classique,ORG,0.19285714285714287,0.0,fr,1
-DCU,DCU,ORG,0.08333333333333333,0.0,fr,1
-Warner,Warner,ORG,0.08333333333333333,0.0,fr,1
-Ve République,Ve République,ORG,0.16,0.0,fr,1
-The Spectator,The Spectator,ORG,0.14,0.0,fr,1
-Ebra,Ebra,ORG,0.10999999999999999,0.0,fr,1
-Nouvelle Énergie e,Nouvelle Énergie e,ORG,0.10999999999999999,0.0,fr,1
-DC Studios,DC Studios,ORG,-0.0825,0.0,fr,1
-DC Studios nont,DC Studios nont,ORG,-0.0825,0.0,fr,1
-Canon Français,Canon Français,ORG,0.25555555555555554,0.0,fr,1
-Nouvelle Énergie et maire de Cannes,Nouvelle Énergie et maire de Cannes,ORG,0.20500000000000002,0.0,fr,1
-Eurexpo Lyon,Eurexpo Lyon,ORG,0.20500000000000002,0.0,fr,1
-Nouvelle Énergie serre des dizaines de mains,Nouvelle Énergie serre des dizaines de mains,ORG,0.20500000000000002,0.0,fr,1
-Miss Nord,Miss Nord,ORG,0.04000000000000001,0.0,fr,1
-Huf,Huf,ORG,-0.10000000000000002,0.0,fr,1
-REUTERS,REUTERS,ORG,0.19333333333333336,0.0,fr,1
-D,D,ORG,0.11800000000000002,0.0,fr,1
-La Repubblica,La Repubblica,ORG,0.15899999999999997,0.0,fr,1
-Fabien Rouss,Fabien Rouss,ORG,0.11777777777777779,0.0,fr,1
-France Industrie,France Industrie,ORG,0.07142857142857142,0.0,fr,1
-Rassemblement nationale,Rassemblement nationale,ORG,-0.06000000000000001,0.0,fr,1
-The Fate of Ophelia,The Fate of Ophelia,ORG,0.4266666666666667,0.0,fr,1
-Sénat Géra,Sénat Géra,ORG,0.12333333333333334,0.0,fr,1
-FENÓMENO BARRIAL,FENÓMENO BARRIAL,ORG,0.0,0.0,fr,1
-sud-)américain,sud-)américain,ORG,0.0,0.0,fr,1
-Yes,Yes,ORG,0.139,0.0,fr,1
-Oli cligne des yeux,Oli cligne des yeux,ORG,0.14999999999999997,0.0,fr,1
-Oli,Oli,ORG,0.14999999999999997,0.0,fr,1
-JT de,JT de,ORG,0.07500000000000001,0.0,fr,1
-Parlement de Strasbourg,Parlement de Strasbourg,ORG,0.04,0.0,fr,1
-ENQUÊTE,ENQUÊTE,ORG,0.145,0.0,fr,1
-DIRECT Emmanuel,DIRECT Emmanuel,ORG,0.07500000000000001,0.0,fr,1
-L'Express,L'Express,ORG,-1.0,0.0,fr,1
-Tedd,Tedd,ORG,0.024999999999999994,0.0,fr,1
-New York Times,New York Times,ORG,0.10000000000000002,0.0,fr,1
+DC,DC,ORG,0.15285714285714286,0.0,fr,1
+Ve République,Ve République,ORG,-0.06285714285714286,0.0,fr,1
 Constitution,Constitution,ORG,0.08333333333333333,0.0,fr,1
+DCU,DCU,ORG,0.08333333333333333,0.0,fr,1
 Parti communiste français,Parti communiste français,ORG,0.137,0.0,fr,1
+Radio Classique,Radio Classique,ORG,0.19285714285714287,0.0,fr,1
+» appeared first,» appeared first,ORG,0.21250000000000002,0.0,fr,1
 "Gorafi
 ","Gorafi
 ",ORG,0.2625,0.0,fr,1
+Les Échos,Les Échos,ORG,0.19285714285714287,0.0,fr,1
 Affaires étrangères entr,Affaires étrangères entr,ORG,0.12000000000000002,0.0,fr,1
+BFM TV,BFM TV,ORG,0.02499999999999999,0.0,fr,1
 Ve République ,Ve République ,ORG,-0.06285714285714286,0.0,fr,1
-Ve République,Ve République,ORG,-0.06285714285714286,0.0,fr,1
+institut Odoxa,institut Odoxa,ORG,0.11466666666666665,0.0,fr,1
+DC Studios nont,DC Studios nont,ORG,-0.0825,0.0,fr,1
 BFM,BFM,ORG,0.2555555555555556,0.0,fr,1
 débatt,débatt,ORG,0.2555555555555556,0.0,fr,1
 CARTE,CARTE,ORG,0.22500000000000003,0.0,fr,1
-Saxo Bank,Saxo Bank,ORG,0.18,0.0,fr,1
-Le poste,Le poste,ORG,0.121,0.0,fr,1
-ministre de l’Économie,ministre de l’Économie,ORG,0.07300000000000001,0.0,fr,1
-The Times,The Times,ORG,0.2966666666666667,0.0,fr,1
-Parti socialiste e,Parti socialiste e,ORG,0.10111111111111112,0.0,fr,1
+4V,4V,ORG,-0.028571428571428574,0.0,fr,1
+L'Express,L'Express,ORG,-1.0,0.0,fr,1
+Le Nouv,Le Nouv,ORG,0.09642857142857142,0.0,fr,1
+HuffPost,HuffPost,ORG,0.22166666666666668,0.0,fr,1
+Cato Institute,Cato Institute,ORG,0.11416666666666664,0.0,fr,1
+Bola Negra,Bola Negra,ORG,0.18,0.0,fr,1
+WARNER BROS,WARNER BROS,ORG,-0.265,0.0,fr,1
+Warner,Warner,ORG,0.08333333333333333,0.0,fr,1
+Tedd,Tedd,ORG,0.024999999999999994,0.0,fr,1
+ENTERTAINMENT INC,ENTERTAINMENT INC,ORG,-0.265,0.0,fr,1
+Confédération nationale du Crédit Mutuel,Confédération nationale du Crédit Mutuel,ORG,0.10833333333333334,0.0,fr,1
+médaillé olympique,médaillé olympique,ORG,0.25,0.0,fr,1
+D,D,ORG,0.11800000000000002,0.0,fr,1
+The Crown ,The Crown ,ORG,0.05666666666666667,0.0,fr,1
+Préjugés,Préjugés,ORG,0.05666666666666667,0.0,fr,1
+DC Studios,DC Studios,ORG,-0.0825,0.0,fr,1
+FENÓMENO BARRIAL,FENÓMENO BARRIAL,ORG,0.0,0.0,fr,1
+sud-)américain,sud-)américain,ORG,0.0,0.0,fr,1
+Nouvelle Énergie e,Nouvelle Énergie e,ORG,0.10999999999999999,0.0,fr,1
+Yes,Yes,ORG,0.139,0.0,fr,1
+Behemoth,Behemoth,ORG,0.08800000000000001,0.0,fr,1
+The Crown,The Crown,ORG,0.10999999999999999,0.0,fr,1
+Ebra,Ebra,ORG,0.10999999999999999,0.0,fr,1
+Ve République,Ve République,ORG,0.16,0.0,fr,1
+Amazon,Amazon,ORG,0.13599999999999998,0.0,fr,1
+MI6,MI6,ORG,0.10999999999999999,0.0,fr,1
+Oli cligne des yeux,Oli cligne des yeux,ORG,0.14999999999999997,0.0,fr,1
+Oli,Oli,ORG,0.14999999999999997,0.0,fr,1
+Parlement de Strasbourg,Parlement de Strasbourg,ORG,0.04,0.0,fr,1
+LinkedIn,LinkedIn,ORG,0.10833333333333334,0.0,fr,1
+ENQUÊTE,ENQUÊTE,ORG,0.145,0.0,fr,1
+France Industrie,France Industrie,ORG,0.07142857142857142,0.0,fr,1
+Sénat Géra,Sénat Géra,ORG,0.12333333333333334,0.0,fr,1
+Optimus,Optimus,ORG,0.105,0.0,fr,1
+Écologistes Marine Tondelier,Écologistes Marine Tondelier,ORG,-0.10666666666666667,0.0,fr,1
+CV,CV,ORG,0.08692307692307694,0.0,fr,1
+Orban,Orban,ORG,0.038000000000000006,0.0,fr,1
+Parti socialiste français,Parti socialiste français,ORG,0.057692307692307696,0.0,fr,1
 Etat français pour inégalité,Etat français pour inégalité,ORG,0.1375,0.0,fr,1
 HEC,HEC,ORG,0.1375,0.0,fr,1
 l'Assemblée nationale,l'Assemblée nationale,ORG,0.26666666666666666,0.0,fr,1
-pri,pri,ORG,-0.02874999999999999,0.0,fr,1
 Laïcité,Laïcité,ORG,0.4,0.0,fr,1
 PHOTOPQR,PHOTOPQR,ORG,0.4,0.0,fr,1
 MONTAGNE,MONTAGNE,ORG,0.4,0.0,fr,1
 MAXPPP,MAXPPP,ORG,0.4,0.0,fr,1
 The Guardian,The Guardian,ORG,-0.10777777777777779,0.0,fr,1
-» Vous avez,» Vous avez,ORG,0.11,0.0,fr,1
 Cour,Cour,ORG,0.18999999999999997,0.0,fr,1
-Sciences Po,Sciences Po,ORG,0.08375,0.0,fr,1
 Compagnie de Jésus,Compagnie de Jésus,ORG,0.192,0.0,fr,1
-CV,CV,ORG,0.08692307692307694,0.0,fr,1
 JT,JT,ORG,0.178,0.0,fr,1
+Sciences Po,Sciences Po,ORG,0.08375,0.0,fr,1
 ALAIN,ALAIN,ORG,0.09111111111111111,0.0,fr,1
 prochain(e,prochain(e,ORG,0.04285714285714286,0.0,fr,1
 président(e,président(e,ORG,0.04285714285714286,0.0,fr,1
-Le Média,Le Média,ORG,0.03222222222222223,0.0,fr,1
-Parti,Parti,ORG,-0.04375,0.0,fr,1
+The Times,The Times,ORG,0.2966666666666667,0.0,fr,1
 The Beatles,The Beatles,ORG,0.02541666666666666,0.0,fr,1
 CV mensonger,CV mensonger,ORG,0.016250000000000004,0.0,fr,1
-Alternatives Economiques ,Alternatives Economiques ,ORG,0.025,0.0,fr,1
-Parti socialiste français,Parti socialiste français,ORG,0.057692307692307696,0.0,fr,1
-Cevipof,Cevipof,ORG,0.08375,0.0,fr,1
+na,na,ORG,0.016250000000000004,0.0,fr,1
+RTBF,RTBF,ORG,0.2,0.0,fr,1
 Raphaë,Raphaë,ORG,0.03799999999999999,0.0,fr,1
-Assemblée nation,Assemblée nation,ORG,0.15411111111111112,0.0,fr,1
-Truth social,Truth social,ORG,0.12999999999999998,0.0,fr,1
+Premier secrétaire du Parti socialiste,Premier secrétaire du Parti socialiste,ORG,0.020909090909090905,0.0,fr,1
+Trump Vous,Trump Vous,ORG,-0.06249999999999999,0.0,fr,1
+Edito,Edito,ORG,0.14875,0.0,fr,1
+» Vous avez,» Vous avez,ORG,0.11,0.0,fr,1
+Cevipof,Cevipof,ORG,0.08375,0.0,fr,1
+lAFP,lAFP,ORG,0.06666666666666667,0.0,fr,1
+Newsmax,Newsmax,ORG,0.11833333333333333,0.0,fr,1
+Elon Musk,Elon Musk,ORG,0.07,0.0,fr,1
+Fondation Louis Vuitton,Fondation Louis Vuitton,ORG,0.19714285714285715,0.0,fr,1
+Modem,Modem,ORG,-0.03142857142857143,0.0,fr,1
+BREFÉdouard,BREFÉdouard,ORG,0.21571428571428572,0.0,fr,1
+France 3.Lécho,France 3.Lécho,ORG,0.21571428571428572,0.0,fr,1
 Trump Media and Technology Group,Trump Media and Technology Group,ORG,0.12000000000000001,0.0,fr,1
+Le poste,Le poste,ORG,0.121,0.0,fr,1
+ministère de la Sécurité intérieure,ministère de la Sécurité intérieure,ORG,0.12999999999999998,0.0,fr,1
+Truth social,Truth social,ORG,0.12999999999999998,0.0,fr,1
+Lions for Lambs,Lions for Lambs,ORG,0.01625,0.0,fr,1
 Trump,Trump,ORG,0.11833333333333333,0.0,fr,1
 Ancienne porte-parole du ministère de la Sécurité intérieure,Ancienne porte-parole du ministère de la Sécurité intérieure,ORG,0.11833333333333333,0.0,fr,1
-Newsmax,Newsmax,ORG,0.11833333333333333,0.0,fr,1
-France 3.Lécho,France 3.Lécho,ORG,0.21571428571428572,0.0,fr,1
+Education sanctuarisé,Education sanctuarisé,ORG,0.06166666666666667,0.0,fr,1
+CNRS,CNRS,ORG,0.08375,0.0,fr,1
 GRS,GRS,ORG,0.08800000000000001,0.0,fr,1
 Parti radical,Parti radical,ORG,0.09875000000000002,0.0,fr,1
-BREFÉdouard,BREFÉdouard,ORG,0.21571428571428572,0.0,fr,1
 studio de développement Easy Fox,studio de développement Easy Fox,ORG,0.026250000000000002,0.0,fr,1
-Modem,Modem,ORG,-0.03142857142857143,0.0,fr,1
-Fondation Louis Vuitton,Fondation Louis Vuitton,ORG,0.19714285714285715,0.0,fr,1
-CNRS,CNRS,ORG,0.08375,0.0,fr,1
-Elon Musk,Elon Musk,ORG,0.07,0.0,fr,1
-Data centers étrangers,Data centers étrangers,ORG,-0.004000000000000001,0.0,fr,1
-Optimus,Optimus,ORG,0.105,0.0,fr,1
-Lions for Lambs,Lions for Lambs,ORG,0.01625,0.0,fr,1
+Rotten Tomatoes,Rotten Tomatoes,ORG,0.08333333333333333,0.0,fr,1
+Assemblée nation,Assemblée nation,ORG,0.15411111111111112,0.0,fr,1
+The Telegraph,The Telegraph,ORG,0.10200000000000002,0.0,fr,1
+Parti socialiste e,Parti socialiste e,ORG,0.10111111111111112,0.0,fr,1
 Place publique,Place publique,ORG,-0.0063636363636363664,0.0,fr,1
 parti « Place Publique »,parti « Place Publique »,ORG,-0.09090909090909091,0.0,fr,1
 Parti socialise,Parti socialise,ORG,-0.09090909090909091,0.0,fr,1
-Education sanctuarisé,Education sanctuarisé,ORG,0.06166666666666667,0.0,fr,1
-Rotten Tomatoes,Rotten Tomatoes,ORG,0.08333333333333333,0.0,fr,1
-The Telegraph,The Telegraph,ORG,0.10200000000000002,0.0,fr,1
 A,A,ORG,-0.015999999999999997,0.0,fr,1
-RTBF,RTBF,ORG,0.2,0.0,fr,1
-Premier secrétaire du Parti socialiste,Premier secrétaire du Parti socialiste,ORG,0.020909090909090905,0.0,fr,1
-Riner Estate,Riner Estate,ORG,0.34,0.0,fr,1
-MTV Video Music Awards,MTV Video Music Awards,ORG,0.18625,0.0,fr,1
-HENRIQUE,HENRIQUE,ORG,0.20142857142857146,0.0,fr,1
-FN,FN,ORG,-0.04333333333333334,0.0,fr,1
-AP,AP,ORG,0.098,0.0,fr,1
-Chambre des représentants et du Congrès,Chambre des représentants et du Congrès,ORG,-0.02285714285714286,0.0,fr,1
-Démocrate,Démocrate,ORG,-0.007777777777777778,0.0,fr,1
-Sénat dep,Sénat dep,ORG,-0.007777777777777778,0.0,fr,1
-Parti républicain,Parti républicain,ORG,0.19250000000000003,0.0,fr,1
-Chambre,Chambre,ORG,0.01500000000000001,0.0,fr,1
-Rass,Rass,ORG,0.0665,0.0,fr,1
-Hot Ones,Hot Ones,ORG,0.202,0.0,fr,1
-Sénat ,Sénat ,ORG,0.07090909090909091,0.0,fr,1
-tr,tr,ORG,0.2,0.0,fr,1
-lÉgalité,lÉgalité,ORG,-0.06,0.0,fr,1
-Le Parisien,Le Parisien,ORG,0.023333333333333334,0.0,fr,1
+pri,pri,ORG,-0.02874999999999999,0.0,fr,1
+Chine Cinq,Chine Cinq,ORG,-0.04,0.0,fr,1
+The Daily Beast,The Daily Beast,ORG,-0.4,0.0,fr,1
+les Beatles,les Beatles,ORG,-0.12249999999999998,0.0,fr,1
+Saxo Bank,Saxo Bank,ORG,0.18,0.0,fr,1
 ASMR,ASMR,ORG,-0.1725,0.0,fr,1
-Nation Cest,Nation Cest,ORG,0.023333333333333334,0.0,fr,1
+JEANNE AC,JEANNE AC,ORG,0.0033333333333333457,0.0,fr,1
 Romario,Romario,ORG,0.13125000000000003,0.0,fr,1
 lél,lél,ORG,0.6666666666666666,0.0,fr,1
 Candidat de poids »,Candidat de poids »,ORG,0.25833333333333336,0.0,fr,1
 TMC,TMC,ORG,0.098,0.0,fr,1
 Quotidien,Quotidien,ORG,0.098,0.0,fr,1
-ministère de la Sécurité intérieure,ministère de la Sécurité intérieure,ORG,0.12999999999999998,0.0,fr,1
 FO,FO,ORG,0.1757142857142857,0.0,fr,1
 Campant,Campant,ORG,0.0,0.0,fr,1
-Ciné+ Family,Ciné+ Family,ORG,0.20800000000000002,0.0,fr,1
-WARNER BROS,WARNER BROS,ORG,-0.265,0.0,fr,1
-Trump Vous,Trump Vous,ORG,-0.06249999999999999,0.0,fr,1
 SIPA,SIPA,ORG,0.0033333333333333457,0.0,fr,1
-Edito,Edito,ORG,0.14875,0.0,fr,1
-Chine Cinq,Chine Cinq,ORG,-0.04,0.0,fr,1
-The Daily Beast,The Daily Beast,ORG,-0.4,0.0,fr,1
+Riner Estate,Riner Estate,ORG,0.34,0.0,fr,1
+Data centers étrangers,Data centers étrangers,ORG,-0.004000000000000001,0.0,fr,1
+Les Restos,Les Restos,ORG,0.202,0.0,fr,1
 Saint,Saint,ORG,0.18,0.0,fr,1
+ministère israélien des Affaires étrangères,ministère israélien des Affaires étrangères,ORG,-0.21200000000000002,0.0,fr,1
+Salon Made in France,Salon Made in France,ORG,0.26,0.0,fr,1
+» Son,» Son,ORG,-0.07428571428571427,0.0,fr,1
+Fondapol,Fondapol,ORG,0.007200000000000001,0.0,fr,1
+AJC,AJC,ORG,0.007200000000000001,0.0,fr,1
+lun radical,lun radical,ORG,-0.054000000000000006,0.0,fr,1
+sécharpent,sécharpent,ORG,-0.054000000000000006,0.0,fr,1
+Entreprise & Cité,Entreprise & Cité,ORG,0.18142857142857144,0.0,fr,1
+TotalE,TotalE,ORG,0.27499999999999997,0.0,fr,1
+Fondation des femmes Anne,Fondation des femmes Anne,ORG,0.06,0.0,fr,1
+EBRA,EBRA,ORG,0.025000000000000005,0.0,fr,1
+ISA,ISA,ORG,0.0033333333333333457,0.0,fr,1
+tr,tr,ORG,0.2,0.0,fr,1
+Rass,Rass,ORG,0.0665,0.0,fr,1
+Chambre,Chambre,ORG,0.01500000000000001,0.0,fr,1
+Parti républicain,Parti républicain,ORG,0.19250000000000003,0.0,fr,1
 Sainteté,Sainteté,ORG,0.12,0.0,fr,1
-CTG,CTG,ORG,0.11,0.0,fr,1
-PLFSS,PLFSS,ORG,-0.014444444444444447,0.0,fr,1
+Le Média,Le Média,ORG,0.03222222222222223,0.0,fr,1
 Sud Radio,Sud Radio,ORG,0.011111111111111108,0.0,fr,1
 imp,imp,ORG,0.11636363636363635,0.0,fr,1
+Parti,Parti,ORG,-0.04375,0.0,fr,1
 por,por,ORG,-0.032857142857142856,0.0,fr,1
-JEANNE AC,JEANNE AC,ORG,0.0033333333333333457,0.0,fr,1
 "Amazon MGM Studios
 ","Amazon MGM Studios
 ",ORG,0.07714285714285715,0.0,fr,1
-» Radio France,» Radio France,ORG,0.0,0.0,fr,1
 Mar,Mar,ORG,0.07928571428571429,0.0,fr,1
 Conseil de sécurité de l’ONU,Conseil de sécurité de l’ONU,ORG,0.13,0.0,fr,1
 JT de France 2,JT de France 2,ORG,0.34,0.0,fr,1
 BAROMÈTRE,BAROMÈTRE,ORG,0.11,0.0,fr,1
 New York Post,New York Post,ORG,0.12400000000000003,0.0,fr,1
-ISA,ISA,ORG,0.0033333333333333457,0.0,fr,1
-SS,SS,ORG,0.003999999999999995,0.0,fr,1
-Top Gun Maverick,Top Gun Maverick,ORG,0.040999999999999995,0.0,fr,1
-ENTERTAINMENT INC,ENTERTAINMENT INC,ORG,-0.265,0.0,fr,1
+Alternatives Economiques ,Alternatives Economiques ,ORG,0.025,0.0,fr,1
 Arcom,Arcom,ORG,0.0,0.0,fr,1
 France Culture,France Culture,ORG,0.0,0.0,fr,1
-na,na,ORG,0.016250000000000004,0.0,fr,1
+» Radio France,» Radio France,ORG,0.0,0.0,fr,1
+lÉgalité,lÉgalité,ORG,-0.06,0.0,fr,1
+Ciné+ Family,Ciné+ Family,ORG,0.20800000000000002,0.0,fr,1
+CTG,CTG,ORG,0.11,0.0,fr,1
+HENRIQUE,HENRIQUE,ORG,0.20142857142857146,0.0,fr,1
+PLFSS,PLFSS,ORG,-0.014444444444444447,0.0,fr,1
+AP,AP,ORG,0.098,0.0,fr,1
+Chambre des représentants et du Congrès,Chambre des représentants et du Congrès,ORG,-0.02285714285714286,0.0,fr,1
+Démocrate,Démocrate,ORG,-0.007777777777777778,0.0,fr,1
+Sénat dep,Sénat dep,ORG,-0.007777777777777778,0.0,fr,1
+Génération Écologie Delphine Batho,Génération Écologie Delphine Batho,ORG,0.04999999999999999,0.0,fr,1
