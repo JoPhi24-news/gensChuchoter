@@ -1,27 +1,32 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.492914400008
+'Denis Villeneuve',fr,unknown,#111111,#111111,2,0.601200111088
+'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.523931920007
+'Christian Lell',fr,unknown,#111111,#111111,2,0.505581865755
+'Thomas Gottschalk',fr,unknown,#111111,#111111,2,0.504430144177
+'Juan Archuleta',fr,unknown,#111111,#111111,2,0.500566185307
 'Marine Tondelier',fr,unknown,#111111,#111111,3,0.489490358273
-'Raphaël Glucksmann',fr,unknown,#111111,#111111,3,0.487695246737
-'Jean-Luc Mélenchon',fr,Frankreich,#e8e808,#e8e808,3,0.484031449410
-'Bruno Retailleau',fr,Frankreich,#e8e808,#e8e808,3,0.482484658771
+'Raphaël Glucksmann',fr,unknown,#111111,#111111,3,0.489015053501
+'Jean-Luc Mélenchon',fr,Frankreich,#e8e808,#e8e808,3,0.485365868929
+'Bruno Retailleau',fr,Frankreich,#e8e808,#e8e808,3,0.483825245230
+'David Lisnard',fr,unknown,#111111,#111111,3,0.481164346630
 'Karoline Leavitt',fr,unknown,#111111,#111111,3,0.480554952985
 'Donald Trump',fr,USA,#18e8e8,#18e8e8,3,0.479674489200
-'François Hollande',fr,unknown,#111111,#111111,2,0.476590488916
+'François Hollande',fr,unknown,#111111,#111111,2,0.477273204386
 'Daniel Siad',fr,unknown,#111111,#111111,2,0.475844072400
-'David Lisnard',fr,unknown,#111111,#111111,3,0.475041099111
-'Emmanuel Macron',fr,Frankreich,#e8e808,#e8e808,3,0.474357441485
+'Emmanuel Macron',fr,Frankreich,#e8e808,#e8e808,3,0.475730401212
 'Baptiste Marteau',fr,unknown,#111111,#111111,2,0.473264406632
 'Jon Ossoff',fr,unknown,#111111,#111111,3,0.471803969376
 'Volodymyr Zelensky',fr,Ukraine,#e818e8,#e818e8,3,0.468795910619
 'Thomas Müller',fr,unknown,#111111,#111111,1,0.467418860063
+'Laurent Nuñez',fr,Frankreich,#e8e808,#e8e808,3,0.467322905364
 'JULIEN MUGUET',fr,Frankreich,#e8e808,#e8e808,3,0.466829910635
+'Ségolène Royal',fr,unknown,#111111,#111111,3,0.466729430616
 'David Amiel',fr,unknown,#111111,#111111,2,0.466348097843
-'Ségolène Royal',fr,unknown,#111111,#111111,3,0.466025691186
-'Laurent Nuñez',fr,Frankreich,#e8e808,#e8e808,3,0.465916390967
 'François Ruffin',fr,unknown,#111111,#111111,2,0.465153237354
 'Mark Carney',fr,Kanada,#55ee33,#55ee33,3,0.463889257150
 'Sven Schulze',fr,unknown,#111111,#111111,2,0.463286277921
 'Eric Dane',fr,unknown,#111111,#111111,2,0.462671392302
+'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.462572226992
 'Gérald Darmanin',fr,Frankreich,#e8e808,#e8e808,3,0.462336821949
 'Jonathan Ross',fr,unknown,#111111,#111111,2,0.462158602298
 'Jérôme Guedj',fr,unknown,#111111,#111111,3,0.462139204787
@@ -31,7 +36,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Viktor Orban',fr,unknown,#111111,#111111,3,0.461091830253
 'Nicolas Sarkozy',fr,Frankreich,#e8e808,#e8e808,3,0.460973887977
 'Hunter Schafer',fr,unknown,#111111,#111111,2,0.460563314762
-'Marine Le Pen',fr,Frankreich,#e8e808,#e8e808,3,0.459715687028
 'François Mitterrand',fr,unknown,#111111,#111111,3,0.459700707586
 'Elon Musk',fr,USA,#18e8e8,#18e8e8,3,0.459612508318
 'Premier ministre',fr,Frankreich,#e8e808,#e8e808,3,0.459181207071
@@ -112,6 +116,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Bill Pulte',fr,unknown,#111111,#111111,2,0.436268336758
 'Emmanuel Maurel',fr,unknown,#111111,#111111,3,0.436212675923
 'Mark Kelly',fr,unknown,#111111,#111111,2,0.436124434122
+'Gabriel Attal',fr,Frankreich,#e8e808,#e8e808,3,0.435950781474
 'Amélie de Montchalin',fr,unknown,#111111,#111111,3,0.435916773611
 'laffaire Epstein',fr,unknown,#111111,#111111,2,0.435583766988
 'Yaël Braun-Pivet',fr,Frankreich,#e8e808,#e8e808,2,0.435575628676
@@ -152,7 +157,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Scott Jennings',fr,unknown,#111111,#111111,1,0.432648526862
 'Shara Magomedov',fr,unknown,#111111,#111111,1,0.432608833747
 'Ian Machado Garry',fr,unknown,#111111,#111111,1,0.432253222026
-'Gabriel Attal',fr,Frankreich,#e8e808,#e8e808,3,0.432112747015
 'Ed Gallrein',fr,unknown,#111111,#111111,1,0.432015442676
 'Chris Weidman',fr,unknown,#111111,#111111,1,0.431992271578
 'Ben Shapiro',fr,unknown,#111111,#111111,1,0.431974036422
