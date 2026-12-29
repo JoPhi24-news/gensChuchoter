@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Denis Villeneuve',fr,unknown,#111111,#111111,2,0.601200111088
+'Denis Villeneuve',fr,unknown,#111111,#111111,3,0.584154387607
 'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.523931920007
 'Christian Lell',fr,unknown,#111111,#111111,2,0.505581865755
 'Thomas Gottschalk',fr,unknown,#111111,#111111,2,0.504430144177
@@ -722,6 +722,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Chris Kirkpatrick',fr,USA,#18e8e8,#18e8e8,1,0.311607424855
 'Kim Mulkey',fr,USA,#18e8e8,#18e8e8,1,0.311506746778
 'Berkshire Hathaway',fr,USA,#18e8e8,#18e8e8,1,0.311451284549
+'Robert Downey Jr',fr,unknown,#111111,#111111,2,0.311346916068
 'Sunny Hostin',fr,USA,#18e8e8,#18e8e8,1,0.311309982180
 'Matt Lauer',fr,USA,#18e8e8,#18e8e8,1,0.311278314418
 'Sara Haines',fr,unknown,#111111,#111111,1,0.311168825655
@@ -741,7 +742,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Karin Prien',fr,Deutschland,#335599,#335599,1,0.310593718750
 'Henry Ford',fr,USA,#18e8e8,#18e8e8,2,0.310545277647
 'Fabrice Aidan',fr,unknown,#111111,#111111,1,0.310542845449
-'Robert Downey Jr',fr,unknown,#111111,#111111,2,0.310353871239
 'Steve Wozniak',fr,USA,#18e8e8,#18e8e8,1,0.310313490800
 'Charles Barkley',fr,unknown,#111111,#111111,1,0.310272524743
 'Linda Yaccarino',fr,USA,#18e8e8,#18e8e8,2,0.309995665705
@@ -810,13 +810,13 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Joe Alwyn',fr,unknown,#111111,#111111,1,0.301196052426
 'Jon Hamm',fr,unknown,#111111,#111111,1,0.301113422371
 'Mukesh Ambani',fr,Indien,#995533,#995533,2,0.301088343911
+'Anya Taylor-Joy',fr,unknown,#111111,#111111,1,0.300859918910
 'Pape François',fr,Vatikan,#58b8e8,#58b8e8,3,0.300578144832
 'Joe Jonas',fr,USA,#18e8e8,#18e8e8,1,0.300571306669
 'Leon Botstein',fr,USA,#18e8e8,#18e8e8,1,0.300324030479
 'George Bush',fr,USA,#18e8e8,#18e8e8,1,0.300140855634
 'Konrad Adenauer',fr,Deutschland,#1818e8,#1818e8,1,0.300058768253
 'Lyna Khoudri',fr,unknown,#111111,#111111,1,0.299936411269
-'Anya Taylor-Joy',fr,unknown,#111111,#111111,1,0.299849678110
 'Mark Meadows',fr,unknown,#111111,#111111,1,0.299771492972
 'Patrick Pouyanné',fr,Frankreich,#e8e808,#e8e808,2,0.299712965221
 'Sergio Massa',fr,unknown,#111111,#111111,1,0.299050082381
