@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Denis Villeneuve',fr,unknown,#111111,#111111,3,0.532804571137
 'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.523931920007
 'Christian Lell',fr,unknown,#111111,#111111,2,0.505581865755
 'Thomas Gottschalk',fr,unknown,#111111,#111111,2,0.504430144177
@@ -19,6 +18,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Volodymyr Zelensky',fr,Ukraine,#e818e8,#e818e8,3,0.468795910619
 'Thomas Müller',fr,unknown,#111111,#111111,1,0.467418860063
 'Laurent Nuñez',fr,Frankreich,#e8e808,#e8e808,3,0.467322905364
+'Denis Villeneuve',fr,unknown,#111111,#111111,3,0.466927299557
 'JULIEN MUGUET',fr,Frankreich,#e8e808,#e8e808,3,0.466829910635
 'Ségolène Royal',fr,unknown,#111111,#111111,3,0.466729430616
 'David Amiel',fr,unknown,#111111,#111111,2,0.466348097843
