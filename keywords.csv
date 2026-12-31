@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.523931920007
 'Christian Lell',fr,unknown,#111111,#111111,2,0.505581865755
 'Thomas Gottschalk',fr,unknown,#111111,#111111,2,0.504430144177
 'Juan Archuleta',fr,unknown,#111111,#111111,2,0.500566185307
@@ -11,8 +10,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Karoline Leavitt',fr,unknown,#111111,#111111,3,0.480554952985
 'Donald Trump',fr,USA,#18e8e8,#18e8e8,3,0.479674489200
 'François Hollande',fr,unknown,#111111,#111111,2,0.477273204386
+'Emmanuel Macron',fr,Frankreich,#e8e808,#e8e808,3,0.476414830462
 'Daniel Siad',fr,unknown,#111111,#111111,2,0.475844072400
-'Emmanuel Macron',fr,Frankreich,#e8e808,#e8e808,3,0.475730401212
 'Baptiste Marteau',fr,unknown,#111111,#111111,2,0.473264406632
 'Jon Ossoff',fr,unknown,#111111,#111111,3,0.471803969376
 'Volodymyr Zelensky',fr,Ukraine,#e818e8,#e818e8,3,0.468795910619
@@ -38,6 +37,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hunter Schafer',fr,unknown,#111111,#111111,2,0.460563314762
 'François Mitterrand',fr,unknown,#111111,#111111,3,0.459700707586
 'Elon Musk',fr,USA,#18e8e8,#18e8e8,3,0.459612508318
+'Édouard Philippe',fr,Frankreich,#e8e808,#e8e808,3,0.459387766097
 'Premier ministre',fr,Frankreich,#e8e808,#e8e808,3,0.459181207071
 'Maria Corina Machado',fr,Venezuela,#aa3399,#aa3399,2,0.458848631920
 'président de la République',fr,Frankreich,#e8e808,#e8e808,3,0.457920003923
